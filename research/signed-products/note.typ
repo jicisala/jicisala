@@ -1,11 +1,11 @@
 #let title = "Coefficients of powers of a product of signed linear forms"
-#let who = "jicisala"
+#let who = "宋尚儒"
 #set document(title: title, author: who, date: datetime(year: 2026, month: 12, day: 13))
 #let teal = rgb("#08665e")
 #let ink = rgb("#152335")
 #let soft = rgb("#485c6c")
 #set page(paper: "a4", margin: (left: 55pt, right: 55pt, top: 64pt, bottom: 62pt))
-#set text(font: "Libertinus Serif", size: 12pt, fill: ink, lang: "en")
+#set text(font: ("Libertinus Serif", "Microsoft YaHei"), size: 12pt, fill: ink, lang: "en")
 #set par(justify: true, leading: 0.65em, spacing: 1.08em)
 #show math.equation.where(block: true): set block(above: 1.06em, below: 1.06em)
 #show link: set text(fill: teal)
@@ -20,7 +20,7 @@
   #set par(leading: 7pt)
   #text(size: 25pt, weight: "bold")[Coefficients of powers of a product \ of signed linear forms]
 ]
-#text(size: 12pt, fill: teal, weight: "bold")[#who] #h(8pt) #text(size: 10.5pt, fill: soft)[13 December 2026 #h(5pt) / #h(5pt) Research note, version 1]
+#text(size: 12pt, fill: teal, weight: "bold")[#who] #h(8pt) #text(size: 10.5pt, fill: soft)[13 December 2026 #h(5pt) / #h(5pt) Research note, version 1.1]
 #v(3pt)
 #key[Abstract.] PalmTopTigerMO conjectured a formula for the coefficient of a monomial involving four variables in a product over all choices of signs \[1\]. We prove the proposed terminating $""_7 F_6 (1)$ formula for every positive integral power of the four-variable product. The proof separates a double sum by a finite summation identity. A convolution then gives a symmetric five-variable formula, and a logarithmic expansion covers arbitrary support.
 

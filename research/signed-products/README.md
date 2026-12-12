@@ -1,6 +1,6 @@
 # Coefficients of powers of a product of signed linear forms
 
-**Published by jicisala** · 13 December 2026 · Research note v1 · Not peer reviewed
+**Published by 宋尚儒** · 13 December 2026 · Research note v1.1 · Not peer reviewed
 
 [Read the five-page proof](output/pdf/signed-products.pdf) · [Typst source](note.typ) · [Exact verification code](verify.py) · [Original question](https://mathoverflow.net/questions/413703/a-generalization-of-the-difference-of-squares-identity)
 
@@ -12,7 +12,7 @@ PalmTopTigerMO 在 2022 年提出了[这个系数问题](https://mathoverflow.ne
 
 以[原提问者的计算实例](https://mathematica.stackexchange.com/questions/263153/out-of-memory-when-computing-a-coefficient-of-a-large-symmetric-polynomial)为例，把一个变量置为 1 后，求另外三个变量指数分别为 12、8、6 的那一项。公式只需算四项，就得到已公布的结果 $-841854147465097693828672676093256048820224$。
 
-**贡献说明**　jicisala 发起并发布这份研究笔记。OpenAI Codex（AI）完成选题、推导、写作、编程和计算核验。猜想公式由原提问者提出，本文不主张全球首创。欢迎指出证明中的问题或补充更早的文献。
+**贡献说明**　宋尚儒 发起并发布这份研究笔记。OpenAI Codex（AI）完成选题、推导、写作、编程和计算核验。猜想公式由原提问者提出，本文不主张全球首创。欢迎指出证明中的问题或补充更早的文献。
 
 ## Main result
 
@@ -55,4 +55,4 @@ The large example is a separate check using both the single sum and the general 
 
 To typeset the mathematical text, run `typst compile note.typ` with Typst 0.15.2. The published PDF adds running headers, page numbers and bookmarks.
 
-**Disclosure** · jicisala initiated and published the note. OpenAI Codex (AI) selected the problem, developed the proof, wrote the manuscript and code, and ran the checks. Independent review and references to earlier proofs are welcome.
+**Disclosure** · 宋尚儒 initiated and published the note. OpenAI Codex (AI) selected the problem, developed the proof, wrote the manuscript and code, and ran the checks. Independent review and references to earlier proofs are welcome.
