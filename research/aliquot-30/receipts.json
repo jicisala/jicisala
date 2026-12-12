@@ -1,0 +1,1208 @@
+{
+  "source": "https://factordb.com/rpc",
+  "method": "report_factors",
+  "github_commit_before_reporting": "25c784c353059541f91fe99d5ae87a08496de628",
+  "account_checked": "Sat, 12 Dec 2026 18:59:45 GMT",
+  "reports": [
+    {
+      "cofactor_id": "1100000011654871447",
+      "term_id": "1100000008795124064",
+      "start": "10320822",
+      "index": 1008,
+      "next_value": "54490006473090147354804385820202544214222335065172902333041833126144275800761568849580459700284",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:47 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989840774",
+          "1100000015989840775"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:48 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "58227269270522975391982009364934355361",
+          "exponent": 1,
+          "fid": "1100000015989840774",
+          "status": "P"
+        },
+        {
+          "base": "75201275108968906128095973537082244809",
+          "exponent": 1,
+          "fid": "1100000015989840775",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989840774",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:52 GMT"
+    },
+    {
+      "cofactor_id": "1100000011679422294",
+      "term_id": "1100000011678021520",
+      "start": "10868256",
+      "index": 679,
+      "next_value": "2669421517946442510229605043084225515153760130002436823107357344929214181026299827176",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:49 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989840996",
+          "1100000015989840997"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:50 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "1258965839104435437404016964342277",
+          "exponent": 1,
+          "fid": "1100000015989840996",
+          "status": "P"
+        },
+        {
+          "base": "1287991904501329849427672092953381360493447",
+          "exponent": 1,
+          "fid": "1100000015989840997",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989840996",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:53 GMT"
+    },
+    {
+      "cofactor_id": "1100000012874632970",
+      "term_id": "1100000012874631745",
+      "start": "11792808",
+      "index": 1248,
+      "next_value": "661888252754304515221113645561520931639038302141279251605967933697881492550648644",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:50 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989841164",
+          "1100000015989841165"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:51 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "192433060758604841844646431531981593",
+          "exponent": 1,
+          "fid": "1100000015989841164",
+          "status": "P"
+        },
+        {
+          "base": "3085464060229573276407967743331384760081",
+          "exponent": 1,
+          "fid": "1100000015989841165",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989841164",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:54 GMT"
+    },
+    {
+      "cofactor_id": "1100000011971457040",
+      "term_id": "1100000011599024073",
+      "start": "12656736",
+      "index": 1231,
+      "next_value": "11357888019979570043943043364108914142578106473424057489324751936812376624699111864587987229203817000",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:52 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989841344",
+          "1100000015989841345"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:53 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "12284362483895182063546745903173",
+          "exponent": 1,
+          "fid": "1100000015989841344",
+          "status": "P"
+        },
+        {
+          "base": "759147268833281689100890847762438397562997803",
+          "exponent": 1,
+          "fid": "1100000015989841345",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989841344",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:54 GMT"
+    },
+    {
+      "cofactor_id": "1100000013781542967",
+      "term_id": "1100000013781542908",
+      "start": "13675116",
+      "index": 824,
+      "next_value": "10615773333606330309073551566441552346318928917514590424899830704771287713067362340",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:54 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989841506",
+          "1100000015989841507"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:54 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "432451181962134289036250505282140653",
+          "exponent": 1,
+          "fid": "1100000015989841506",
+          "status": "P"
+        },
+        {
+          "base": "5275322515866599497474208236692869354789",
+          "exponent": 1,
+          "fid": "1100000015989841507",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989841506",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:55 GMT"
+    },
+    {
+      "cofactor_id": "1100000012862309605",
+      "term_id": "1100000012862287402",
+      "start": "14144394",
+      "index": 483,
+      "next_value": "13092411536746482496360394720113617421691924997273209535160459815686769002275365008",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:55 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989841930",
+          "1100000015989841931"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:56 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "416616617641929287554094302347761",
+          "exponent": 1,
+          "fid": "1100000015989841930",
+          "status": "P"
+        },
+        {
+          "base": "96463044645919562999352324790993859122913",
+          "exponent": 1,
+          "fid": "1100000015989841931",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989841930",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:56 GMT"
+    },
+    {
+      "cofactor_id": "1100000013765533645",
+      "term_id": "1100000013670766564",
+      "start": "14593800",
+      "index": 466,
+      "next_value": "2283052017424791875633640066655478617937379073285741144318885575819069708481579371235737725278920",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:57 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989842131",
+          "1100000015989842132"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:58 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "28021628225893504165984107824013248263",
+          "exponent": 1,
+          "fid": "1100000015989842131",
+          "status": "P"
+        },
+        {
+          "base": "60774906713824483120093312430052585109",
+          "exponent": 1,
+          "fid": "1100000015989842132",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989842131",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:57 GMT"
+    },
+    {
+      "cofactor_id": "1100000013748237305",
+      "term_id": "1100000013748236866",
+      "start": "15462432",
+      "index": 840,
+      "next_value": "15996544363690036483990272577860558794658473521768558642189808590202598462548260",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:58:58 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989842373",
+          "1100000015989842374"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:58:59 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "198169620248907324485126460401",
+          "exponent": 1,
+          "fid": "1100000015989842373",
+          "status": "P"
+        },
+        {
+          "base": "223776284915009752804018126973577593089302221",
+          "exponent": 1,
+          "fid": "1100000015989842374",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989842373",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:58 GMT"
+    },
+    {
+      "cofactor_id": "1100000013834499851",
+      "term_id": "1100000013834497436",
+      "start": "15974712",
+      "index": 1301,
+      "next_value": "91909641540672658946331760268140941891172993175830711611648113635665749040758434724",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:00 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989842603",
+          "1100000015989842604"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:01 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "6968429039904406970853454714123343",
+          "exponent": 1,
+          "fid": "1100000015989842603",
+          "status": "P"
+        },
+        {
+          "base": "1411672900003884046473420388500726116893307",
+          "exponent": 1,
+          "fid": "1100000015989842604",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989842603",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:59 GMT"
+    },
+    {
+      "cofactor_id": "1100000013867567206",
+      "term_id": "1100000013867556737",
+      "start": "16543854",
+      "index": 672,
+      "next_value": "258952754010895618431603719755385303983049711200131244027909260066845711459118",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:02 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989842797",
+          "1100000015989842798"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:02 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "31783379413973903799425842684039",
+          "exponent": 1,
+          "fid": "1100000015989842797",
+          "status": "P"
+        },
+        {
+          "base": "5778316807556802898328628460967525252261501",
+          "exponent": 1,
+          "fid": "1100000015989842798",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989842797",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 18:59:59 GMT"
+    },
+    {
+      "cofactor_id": "1100000015570374585",
+      "term_id": "1100000015567402100",
+      "start": "17423910",
+      "index": 577,
+      "next_value": "36963422471584346255930795056109952082230838502374509668504399523003761899977219892",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:03 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989842950",
+          "1100000015989842951"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:04 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "200858772426689304731088585585763",
+          "exponent": 1,
+          "fid": "1100000015989842950",
+          "status": "P"
+        },
+        {
+          "base": "17775860487134564084460888659925553812529",
+          "exponent": 1,
+          "fid": "1100000015989842951",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989842950",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "cofactor_id": "1100000013849070500",
+      "term_id": "1100000013849070476",
+      "start": "17669160",
+      "index": 509,
+      "next_value": "383953820453508262411849617560604513684567301729596892702193338593020811582004",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:05 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989843118",
+          "1100000015989843120"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:06 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "41651856513727866712425818155072663",
+          "exponent": 1,
+          "fid": "1100000015989843118",
+          "status": "P"
+        },
+        {
+          "base": "36008469650139056302826460359384795976967",
+          "exponent": 1,
+          "fid": "1100000015989843120",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989843118",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:47 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:01 GMT"
+    },
+    {
+      "cofactor_id": "1100000015539129987",
+      "term_id": "1100000015539129871",
+      "start": "17887746",
+      "index": 2152,
+      "next_value": "19652205205411979436707304129772130791473493240489740168365350291428407251423946532",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:06 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989843663",
+          "1100000015989843664"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:08 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "219485478080525480042074181801",
+          "exponent": 1,
+          "fid": "1100000015989843663",
+          "status": "P"
+        },
+        {
+          "base": "3384820354447139891668527650027031490332012157",
+          "exponent": 1,
+          "fid": "1100000015989843664",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989843663",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:48 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:02 GMT"
+    },
+    {
+      "cofactor_id": "1100000013843733822",
+      "term_id": "1100000013843733779",
+      "start": "19511480",
+      "index": 624,
+      "next_value": "414238530915500610609588135662314156704313427258628248711517728609161733802756",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:09 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989844066",
+          "1100000015989844067"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:09 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "1240332335171489708407238631167",
+          "exponent": 1,
+          "fid": "1100000015989844066",
+          "status": "P"
+        },
+        {
+          "base": "6072251314779900020695940492468368819970006393",
+          "exponent": 1,
+          "fid": "1100000015989844067",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989844066",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:48 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:03 GMT"
+    },
+    {
+      "cofactor_id": "1100000012760581720",
+      "term_id": "1100000012760581699",
+      "start": "20420736",
+      "index": 667,
+      "next_value": "46597725902982883285107796406968501867088411155378946700890111507293609110204",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:10 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989844349",
+          "1100000015989844350"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:11 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "2880443046480181358264740734067",
+          "exponent": 1,
+          "fid": "1100000015989844349",
+          "status": "P"
+        },
+        {
+          "base": "1011079831102804772730162783912519036202893713",
+          "exponent": 1,
+          "fid": "1100000015989844350",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989844349",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:48 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:04 GMT"
+    },
+    {
+      "cofactor_id": "1100000013942330342",
+      "term_id": "1100000013942254805",
+      "start": "21057084",
+      "index": 1226,
+      "next_value": "15810524557604274788438316747062408393725658718944554529392145871277684467928598426280",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:12 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989844560",
+          "1100000015989844562"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:13 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "2478105853793646789967487038022729",
+          "exponent": 1,
+          "fid": "1100000015989844560",
+          "status": "P"
+        },
+        {
+          "base": "197357671366959365356936033213699488315949",
+          "exponent": 1,
+          "fid": "1100000015989844562",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989844560",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:48 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:05 GMT"
+    },
+    {
+      "cofactor_id": "1100000013812760131",
+      "term_id": "1100000013812760116",
+      "start": "21262230",
+      "index": 582,
+      "next_value": "1290276491656520148587603467584335874401900954072671933330158100617144699705066",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:13 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989844864",
+          "1100000015989844865"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:14 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "109389181844627106087389759771",
+          "exponent": 1,
+          "fid": "1100000015989844864",
+          "status": "P"
+        },
+        {
+          "base": "2861543966769469944273526284856547988736554223",
+          "exponent": 1,
+          "fid": "1100000015989844865",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989844864",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:48 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:06 GMT"
+    },
+    {
+      "cofactor_id": "1100000012685151489",
+      "term_id": "1100000012685143631",
+      "start": "21604824",
+      "index": 2164,
+      "next_value": "60538558145671685556825628670809999328920260098442191315693890249002581653581648",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:15 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989845069",
+          "1100000015989845070"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:16 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "3021262966901813377931749615532001011",
+          "exponent": 1,
+          "fid": "1100000015989845069",
+          "status": "P"
+        },
+        {
+          "base": "11133948821194727627617963781925243269",
+          "exponent": 1,
+          "fid": "1100000015989845070",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989845069",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:48 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:07 GMT"
+    },
+    {
+      "cofactor_id": "1100000013862843127",
+      "term_id": "1100000013862842931",
+      "start": "22541400",
+      "index": 445,
+      "next_value": "1560274805307097697114521653406685972475823007282323542638215825479462107118",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:17 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989845467",
+          "1100000015989845468"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:17 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "103113178738065534542639895169433",
+          "exponent": 1,
+          "fid": "1100000015989845467",
+          "status": "P"
+        },
+        {
+          "base": "2521945342652084153982613666372432406701931",
+          "exponent": 1,
+          "fid": "1100000015989845468",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989845467",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:49 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:08 GMT"
+    },
+    {
+      "cofactor_id": "1100000015526247064",
+      "term_id": "1100000015526247037",
+      "start": "23054166",
+      "index": 654,
+      "next_value": "571087362301315076353119413172903666827720613113641292006965154197388915742",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:18 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989845873",
+          "1100000015989845874"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:19 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "210412443189767760525954885131",
+          "exponent": 1,
+          "fid": "1100000015989845873",
+          "status": "P"
+        },
+        {
+          "base": "452355505251068674674835846373079186623636321",
+          "exponent": 1,
+          "fid": "1100000015989845874",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989845873",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:49 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:09 GMT"
+    },
+    {
+      "cofactor_id": "1100000012277620684",
+      "term_id": "1100000012277620674",
+      "start": "23118630",
+      "index": 674,
+      "next_value": "10252976820699382278703565975306566874685061599702951571296066607520275402844",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:20 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989846258",
+          "1100000015989846259"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:21 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "18137657299476345225941941208813",
+          "exponent": 1,
+          "fid": "1100000015989846258",
+          "status": "P"
+        },
+        {
+          "base": "2784663650044424063662735886690649458244491",
+          "exponent": 1,
+          "fid": "1100000015989846259",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989846258",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:49 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:10 GMT"
+    },
+    {
+      "cofactor_id": "1100000013849270402",
+      "term_id": "1100000013849268881",
+      "start": "23529942",
+      "index": 2203,
+      "next_value": "1526846405328085039723942590800271928915250883676810472024565591453199147702514613012",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:21 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989846685",
+          "1100000015989846686"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:22 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "530435466777174531762131719430263703",
+          "exponent": 1,
+          "fid": "1100000015989846685",
+          "status": "P"
+        },
+        {
+          "base": "6187773401560261454882813467895069186281",
+          "exponent": 1,
+          "fid": "1100000015989846686",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989846685",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:49 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:10 GMT"
+    },
+    {
+      "cofactor_id": "1100000015509499531",
+      "term_id": "1100000015509286359",
+      "start": "23937144",
+      "index": 285,
+      "next_value": "4249915168357290810391564680703051550672101259200683759868020570832556975122047480",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:23 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989847151",
+          "1100000015989847152"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:24 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "30913504316374114737778206566887",
+          "exponent": 1,
+          "fid": "1100000015989847151",
+          "status": "P"
+        },
+        {
+          "base": "1371899107886276878935407083223683027052927",
+          "exponent": 1,
+          "fid": "1100000015989847152",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989847151",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:49 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:11 GMT"
+    },
+    {
+      "cofactor_id": "1100000012769979301",
+      "term_id": "1100000012769979298",
+      "start": "24051198",
+      "index": 247,
+      "next_value": "86178284933942248474026921563023210843617623975638177777911617424994036754592",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:25 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989847729",
+          "1100000015989847730"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:25 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "82566453262454255503986831879629",
+          "exponent": 1,
+          "fid": "1100000015989847729",
+          "status": "P"
+        },
+        {
+          "base": "776595641269538359090773139233022223834611",
+          "exponent": 1,
+          "fid": "1100000015989847730",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989847729",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:49 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:12 GMT"
+    },
+    {
+      "cofactor_id": "1100000015527799939",
+      "term_id": "1100000015527722069",
+      "start": "25134708",
+      "index": 466,
+      "next_value": "34561782422777714020190148755895673752999474298838397521623988410217130871588920",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:27 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989848175",
+          "1100000015989848176"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:27 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "25241430584734179203810800544141",
+          "exponent": 1,
+          "fid": "1100000015989848175",
+          "status": "P"
+        },
+        {
+          "base": "24329213957705045402688429236093106315217547",
+          "exponent": 1,
+          "fid": "1100000015989848176",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989848175",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:50 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:13 GMT"
+    },
+    {
+      "cofactor_id": "1100000015943242808",
+      "term_id": "1100000015943233358",
+      "start": "25507104",
+      "index": 758,
+      "next_value": "51069264369128548665829276622537329978206903103301188341566656710939081897678078",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:28 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989848469",
+          "1100000015989848470"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:29 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "65661297582415263438650887467887",
+          "exponent": 1,
+          "fid": "1100000015989848469",
+          "status": "P"
+        },
+        {
+          "base": "2779987153793254554558655623827599824294839",
+          "exponent": 1,
+          "fid": "1100000015989848470",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989848469",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:50 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:14 GMT"
+    },
+    {
+      "cofactor_id": "1100000015529232965",
+      "term_id": "1100000015529232957",
+      "start": "25957440",
+      "index": 600,
+      "next_value": "59501227044515517078527730550446066546083332025649642521361176741446865564664",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:30 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989848815",
+          "1100000015989848817"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:31 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "5952471444201428145279433182443",
+          "exponent": 1,
+          "fid": "1100000015989848815",
+          "status": "P"
+        },
+        {
+          "base": "1443682001329733555260140765112142820193037",
+          "exponent": 1,
+          "fid": "1100000015989848817",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989848815",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:50 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:15 GMT"
+    },
+    {
+      "cofactor_id": "1100000015560289781",
+      "term_id": "1100000015560289778",
+      "start": "27635040",
+      "index": 584,
+      "next_value": "13070174915618744187789405561517059269419077758654567096926412221342730238764",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:32 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989849463",
+          "1100000015989849464"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:32 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "689118887180435409716238768190393",
+          "exponent": 1,
+          "fid": "1100000015989849463",
+          "status": "P"
+        },
+        {
+          "base": "35651319995321225673734458331944052272043",
+          "exponent": 1,
+          "fid": "1100000015989849464",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989849463",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:50 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:16 GMT"
+    },
+    {
+      "cofactor_id": "1100000015778760991",
+      "term_id": "1100000015778760909",
+      "start": "29371140",
+      "index": 551,
+      "next_value": "1301081656112390087724224489279699969347372868200616828343699722894596290472",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:33 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989849793",
+          "1100000015989849794"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:34 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "958795070381020520543547674753",
+          "exponent": 1,
+          "fid": "1100000015989849793",
+          "status": "P"
+        },
+        {
+          "base": "452332201915106681635077420141419968720496809",
+          "exponent": 1,
+          "fid": "1100000015989849794",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989849793",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:50 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:17 GMT"
+    },
+    {
+      "cofactor_id": "1100000015519077033",
+      "term_id": "1100000015519077031",
+      "start": "29447706",
+      "index": 428,
+      "next_value": "194928895525815394262299696086911323427182391924961322302386656941463744990632",
+      "before": "C",
+      "term_before": "CF",
+      "checked_at": "Sat, 12 Dec 2026 18:59:35 GMT",
+      "report": {
+        "status": "FF",
+        "credited": 1,
+        "created_ids": [
+          "1100000015989850056",
+          "1100000015989850057"
+        ]
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:59:36 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "public_factors": [
+        {
+          "base": "13833894006814381692902075847102715537",
+          "exponent": 1,
+          "fid": "1100000015989850056",
+          "status": "P"
+        },
+        {
+          "base": "36694464468820384363040765653791948829",
+          "exponent": 1,
+          "fid": "1100000015989850057",
+          "status": "P"
+        }
+      ],
+      "credited_fid": "1100000015989850056",
+      "rechecked_at": "Sat, 12 Dec 2026 18:59:50 GMT",
+      "next_confirmed": true,
+      "displayed_credit": "Shangru Song",
+      "page_checked": "Sat, 12 Dec 2026 19:00:18 GMT"
+    }
+  ]
+}

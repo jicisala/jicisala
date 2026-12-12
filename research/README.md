@@ -6,7 +6,7 @@
 
 | 问题 | 结果 | 研究笔记 |
 | --- | --- | --- |
-| [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 30 个未分解合数 | 为 30 条数列各补齐一项的分解，得到 60 个素因子并算出各自的下一项。 | [30 个结果与复算程序](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) |
+| [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 30 个未分解合数 | 30 条数列各前进一步，60 个新素因子均已确认。30 个原项页面均署名 **Shangru Song**。 | [30 个结果与复算程序](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) |
 | [二元无重叠码](https://leapsinbounds.org/constants/binary-nonoverlapping-code-35/)的最大容量 | 计算得出长度 **35 至 40** 的六个最大值。长度 35 的新构造增加 **537,442** 个码字。 | [证明与程序](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap) · [长度 35 下界投稿](https://github.com/daniel-munro/leaps-in-bounds/pull/498) |
 | [OEIS A094350](https://oeis.org/A094350) 是否可用卢卡斯表示的末位判别？ | 给出充要条件，推得自然密度为 **2/5**，同时确定并列最大值出现的下标。 | [证明及核验](https://github.com/jicisala/jicisala/tree/main/research/lucas-digits) |
 | [5×5 无词方阵](https://rec-puzzles.org/challenges/#kingsmove)是否存在？ | 限定字母互异并使用 CSW24 词表时，最短词长为 3 时有解，为 2 时无解。 | [方阵与证明](https://github.com/jicisala/jicisala/tree/main/research/king-square) |
@@ -23,6 +23,8 @@
 上表两条短递推已有 Georg Fischer 的实现，见 [A137644](https://github.com/archmageirvine/joeis/blob/c755e55be77837a322de6409756cbfa4df734678/src/irvine/oeis/a137/A137644.java#L14) 和 [A137637](https://github.com/archmageirvine/joeis/blob/dc04ec50c975f35c16f88ec7d2964bc069b326a0/src/irvine/oeis/a137/A137637.java#L12)。笔记给出最优性证明。
 
 ## FactorDB 公开记录
+
+本次[30 条真因数和数列的公开记录](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30)列出每条数列的起点、原下标和署名链接。[上报回执](https://github.com/jicisala/jicisala/blob/main/research/aliquot-30/receipts.json)可与[上报前的分解与下一项预测](https://github.com/jicisala/jicisala/commit/25c784c353059541f91fe99d5ae87a08496de628)交叉核对。
 
 此前三批的六个余因子在提交前均为 `C`，提交后原数及余因子均为 `FF`。下表记录 2026 年 12 月 13 日北京时间 02:12:02 和 02:33:02 两次数据库刷新时，各数列首个未完全分解项的下标。[数据库的署名规则](https://factordb.com/api)要求拆分出的两个新因子都至少有 30 位。署名使用宋尚儒的拼音 **Shangru Song**。
 
