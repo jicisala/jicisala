@@ -1,0 +1,43 @@
+{
+  "source_rpc": "https://factordb.com/rpc",
+  "frontier_timestamp": "2026-12-12T18:12:02Z",
+  "get_number_http_date": "Sat, 12 Dec 2026 18:14:30 GMT",
+  "cases": [
+    {
+      "expression": "2^427+35",
+      "table": {
+        "formula": "2^n+35",
+        "frontier": {
+          "kind": "CF",
+          "n": "427",
+          "open_count": 1,
+          "open_digits": 89
+        },
+        "name": "Dual Proth number k = 35",
+        "oeis": "A220077,A176927"
+      },
+      "term_id": "1100000000628288920",
+      "value": "346583711765101857447301773017885462929554634421977071896309947576827663475703202879996800763017447262173901370175446478621769763",
+      "term_status": "CF",
+      "known_factors_with_multiplicity": [
+        "19",
+        "116331834529",
+        "3318875277005004016406691803"
+      ],
+      "previous_credits": {},
+      "cofactor_id": "1100000015988987186",
+      "cofactor": "47245999248732366165107276678177768991217476287677299788455775410292783069964262200752771",
+      "cofactor_status": "C",
+      "rechecked_status": "C",
+      "split": [
+        "139614475388343194153948955617642837118827",
+        "338403300354893341775985821931131917226524819273"
+      ],
+      "split_id_kinds": [
+        "expr",
+        "expr"
+      ]
+    }
+  ],
+  "recheck_http_date": "Sat, 12 Dec 2026 18:31:02 GMT"
+}

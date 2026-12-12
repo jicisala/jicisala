@@ -7,6 +7,7 @@
 | 问题 | 结果 | 研究笔记 |
 | --- | --- | --- |
 | [1994 年的 32 字母谜题](https://rec-puzzles.org/challenges/#rp-category) | 用三个普通名词可解。若以姓氏为类别，两套名单共给出 765 种组合。 | [解答与穷举程序](https://github.com/jicisala/jicisala/tree/main/research/surname-anagram) |
+| [2⁴²⁷ + 35](https://factordb.com/index.php?id=1100000000628288920) 的完整分解 | 把最后一个 89 位合数分成两个素数。 | [完整分解及证书](https://github.com/jicisala/jicisala/tree/main/research/factorizations-3) |
 | 质数倒数幂和 G(13,12) 与互异分拆数 D(21571) | 分解剩余的 87 位和 88 位合数，并为每个素因子给出证书。 | [两个数列的分解](https://github.com/jicisala/jicisala/tree/main/research/factorizations-2) |
 | [FactorDB 数列分解表](https://factordb.com/tables.php) 中的三个合数 | 补齐 14 步卢卡斯数、广义对偶卡伦数及对偶威廉斯数各一项的全部素因子。 | [计算记录与素性证书](https://github.com/jicisala/jicisala/tree/main/research/factorizations) |
 | [OEIS A137644](https://oeis.org/A137644) 的四阶递推是否成立？ | 成立。多项式系数线性递推的最低阶数为 **3**。 | [摘要及程序](https://github.com/jicisala/jicisala/tree/main/research/recurrences) · [PDF](https://github.com/jicisala/jicisala/blob/main/research/recurrences/output/pdf/recurrences.pdf) |
@@ -20,6 +21,7 @@
 ## English editions
 
 - [A surname solution to Presson’s anagram](https://github.com/jicisala/jicisala/tree/main/research/surname-anagram) gives three examples and counts the solutions over two lists of surnames.
+- [Complete factorization of 2⁴²⁷ + 35](https://github.com/jicisala/jicisala/tree/main/research/factorizations-3) supplies the two missing prime factors.
 - [Two more factorizations](https://github.com/jicisala/jicisala/tree/main/research/factorizations-2) covers a prime reciprocal sum and an entry of OEIS A000009.
 - [Three complete factorizations](https://github.com/jicisala/jicisala/tree/main/research/factorizations) includes the earlier factors, the six additional primes, and recursive primality certificates.
 
