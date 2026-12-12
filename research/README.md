@@ -6,6 +6,7 @@
 
 | 问题 | 结果 | 研究笔记 |
 | --- | --- | --- |
+| [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 30 个未分解合数 | 为 30 条数列各补齐一项的分解，得到 60 个素因子并算出各自的下一项。 | [30 个结果与复算程序](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) |
 | [二元无重叠码](https://leapsinbounds.org/constants/binary-nonoverlapping-code-35/)的最大容量 | 计算得出长度 **35 至 40** 的六个最大值。长度 35 的新构造增加 **537,442** 个码字。 | [证明与程序](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap) · [长度 35 下界投稿](https://github.com/daniel-munro/leaps-in-bounds/pull/498) |
 | [OEIS A094350](https://oeis.org/A094350) 是否可用卢卡斯表示的末位判别？ | 给出充要条件，推得自然密度为 **2/5**，同时确定并列最大值出现的下标。 | [证明及核验](https://github.com/jicisala/jicisala/tree/main/research/lucas-digits) |
 | [5×5 无词方阵](https://rec-puzzles.org/challenges/#kingsmove)是否存在？ | 限定字母互异并使用 CSW24 词表时，最短词长为 3 时有解，为 2 时无解。 | [方阵与证明](https://github.com/jicisala/jicisala/tree/main/research/king-square) |
@@ -23,7 +24,7 @@
 
 ## FactorDB 公开记录
 
-六个余因子在提交前均为 `C`，提交后原数及余因子均为 `FF`。下表记录 2026 年 12 月 13 日北京时间 02:12:02 和 02:33:02 两次数据库刷新时，各数列首个未完全分解项的下标。[数据库的署名规则](https://factordb.com/api)要求拆分出的两个新因子都至少有 30 位。署名使用宋尚儒的拼音 **Shangru Song**。
+此前三批的六个余因子在提交前均为 `C`，提交后原数及余因子均为 `FF`。下表记录 2026 年 12 月 13 日北京时间 02:12:02 和 02:33:02 两次数据库刷新时，各数列首个未完全分解项的下标。[数据库的署名规则](https://factordb.com/api)要求拆分出的两个新因子都至少有 30 位。署名使用宋尚儒的拼音 **Shangru Song**。
 
 | 数列项 | 首个未解下标变化 | 公开署名 | 提交记录 |
 | --- | --- | --- | --- |
@@ -38,6 +39,7 @@
 
 ## English editions
 
+- [Thirty term factorizations in aliquot sequences](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) gives 30 complete factorizations, the next terms, primality certificates and offline checks from the starting values.
 - [Exact sizes of binary non-overlapping codes of lengths 35 to 40](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap) gives six computer-assisted extremal results and a power series bound for an exact search.
 - [A Lucas-digit criterion for a nonsquare maximum](https://github.com/jicisala/jicisala/tree/main/research/lucas-digits) characterizes OEIS A094350 and proves its density.
 - [A wordless 5 × 5 square](https://github.com/jicisala/jicisala/tree/main/research/king-square) shows why admitting two-letter words changes the answer for a fixed dictionary.
