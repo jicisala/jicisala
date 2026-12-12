@@ -5,13 +5,15 @@ OpenAI Codex（AI）完成选题、计算、程序、核验与写作。文末附
 
 [完整算式](splits.md) · [原始数值及查询记录](records.json) · [素性证书](pratt.json) · [上一批 30 项](../aliquot-30/README.md)
 
-计算完成并再次查询时，100 个原项均为部分分解的 `CF`，每项各有一个无已知分解的合数 `C`。本版先公开全部分解、素性证书与下一项预测。
+前 98 项已经获得 FactorDB 署名。本版在上报前公开第 99 和 100 项的替补分解、素性证书与下一项预测。两项新选的余因子在复查时仍为 `C`。
+
+**清单修订**　[初版](https://github.com/jicisala/jicisala/tree/49b58c73f99b16a4713bb7165535a948e3f78f5f/research/aliquot-100)末两项涉及[起点 30452268](https://factordb.com/index.php?id=1100000015989655991)和[起点 30465204](https://factordb.com/index.php?id=1100000015989649908)。初版公开后、向数据库上报这两项前，原库已将两项记给 James Heinrich。两项均从计数中剔除。现表第 99、100 项改用起点 12582570 和 14407980，前 98 项保持原编号。
 
 ## 要解的问题
 
 从正整数 $a_0$ 出发，每次把当前项除自身以外的所有正因数相加，所得的数就是下一项。例如 $a_0=12$ 时，$a_1=1+2+3+4+6=16$。如果当前项的素因数分解缺了一块，往往就无法按这个办法继续计算。
 
-本次从 [FactorDB 跟踪的真因数和数列](https://factordb.com/sequences.php) 中选取 100 个不同起点，逐一补齐原先最后一项的分解。每条只计一个问题。原数列、上游各项的分解和原项的已知因子来自 FactorDB 及其贡献者。本次求出的 200 个素因子互不相同，每个至少有 30 位。按余因子的十进制长度统计，71 位的有 3 个、72 位的有 4 个、73 位的有 88 个、74 位的有 5 个。
+本次从 [FactorDB 跟踪的真因数和数列](https://factordb.com/sequences.php) 中选取 100 个不同起点，逐一补齐原先最后一项的分解。每条只计一个问题。原数列、上游各项的分解和原项的已知因子来自 FactorDB 及其贡献者。本次求出的 200 个素因子互不相同，每个至少有 30 位。按余因子的十进制长度统计，71 位的有 1 个、72 位的有 4 个、73 位的有 90 个、74 位的有 5 个。
 
 ## 走得最远的一例
 
@@ -32,17 +34,17 @@ a(2695) = 3742476924062030137288676614754869874646737486864154566741120349527470
 ## 如何核对
 
 1. 在本目录运行 `python verify.py`。仅需 Python 3.9 或更高版本的标准库。程序核对 100 个分解、200 个新素因子、前一项到原项及原项到下一项的共 200 步递推。
-2. 安装 `python-flint` 后运行 `python verify_paths.py`。程序从每条数列的起点离线复算到原下标，共 93,316 步。复算时用 FLINT 的 `is_prime` 核验沿途素因子。
+2. 安装 `python-flint` 后运行 `python verify_paths.py`。程序从每条数列的起点离线复算到原下标，共 93,660 步。复算时用 FLINT 的 `is_prime` 核验沿途素因子。
 
 本次用 FLINT 3.6.0 的二次筛分解余因子，使用 python-flint 0.9.0。另一个核验程序枚举前一项和原项的全部真因数，直接求和，结果与公式一致。
 
-[证书文件](pratt.json)包含 3,694 个递归证明节点，覆盖 100 个原项和各自前一项中所有大于等于 10000 的素因子。小于 10000 的数用试除法。对每个较大的 $p$，核对 $p-1$ 的完整素因数分解及见证数 $a$，验证 $a^{p-1}\equiv1\pmod p$。对每个素因子 $q\mid p-1$，验证 $\gcd(a^{(p-1)/q}-1,p)=1$。于是对任意素因子 $r\mid p$，$a$ 模 $r$ 的阶都是 $p-1$。由 $p-1\mid r-1$ 得 $r\ge p$，所以 $p$ 为素数。
+[证书文件](pratt.json)包含 3,702 个递归证明节点，覆盖 100 个原项和各自前一项中所有大于等于 10000 的素因子。小于 10000 的数用试除法。对每个较大的 $p$，核对 $p-1$ 的完整素因数分解及见证数 $a$，验证 $a^{p-1}\equiv1\pmod p$。对每个素因子 $q\mid p-1$，验证 $\gcd(a^{(p-1)/q}-1,p)=1$。于是对任意素因子 $r\mid p$，$a$ 模 $r$ 的阶都是 $p-1$。由 $p-1\mid r-1$ 得 $r\ge p$，所以 $p$ 为素数。
 
 [复算文件](paths.txt)用 `@起点` 区分各条路径。之后每行按重数列出当前项的素因子，省去一次最大素因子，复算时用除法恢复。SHA-256 摘要按下标从 0 到原下标计算，每个十进制整数后附一个 LF 换行。
 
 ## 100 项记录
 
-起点链接到数列，余因子和原项链接到 FactorDB 的对应记录。最后一列可查完整十进制算式。表格按起点升序排列。
+起点链接到数列，余因子和原项链接到 FactorDB 的对应记录。最后一列可查完整十进制算式。前 98 项按起点升序排列，末尾列出两项补充结果。
 
 ### 001 – 025
 
@@ -161,8 +163,8 @@ a(2695) = 3742476924062030137288676614754869874646737486864154566741120349527470
 | 096 | [28265616](https://factordb.com/sequences.php?aq=28265616&type=1) | 655 | [74 位](https://factordb.com/index.php?id=1100000015930245383) | 33 × 41 | [原项](https://factordb.com/index.php?id=1100000015930245379) | [算式][s96] |
 | 097 | [28873632](https://factordb.com/sequences.php?aq=28873632&type=1) | 1531 | [73 位](https://factordb.com/index.php?id=1100000013351252446) | 35 × 38 | [原项](https://factordb.com/index.php?id=1100000013351252433) | [算式][s97] |
 | 098 | [29009016](https://factordb.com/sequences.php?aq=29009016&type=1) | 1085 | [74 位](https://factordb.com/index.php?id=1100000015756147684) | 31 × 43 | [原项](https://factordb.com/index.php?id=1100000015756147538) | [算式][s98] |
-| 099 | [30452268](https://factordb.com/sequences.php?aq=30452268&type=1) | 684 | [71 位](https://factordb.com/index.php?id=1100000015989655994) | 32 × 39 | [原项](https://factordb.com/index.php?id=1100000015989655991) | [算式][s99] |
-| 100 | [30465204](https://factordb.com/sequences.php?aq=30465204&type=1) | 419 | [71 位](https://factordb.com/index.php?id=1100000015989650254) | 36 × 36 | [原项](https://factordb.com/index.php?id=1100000015989649908) | [算式][s100] |
+| 099 | [12582570](https://factordb.com/sequences.php?aq=12582570&type=1) | 799 | [73 位](https://factordb.com/index.php?id=1100000013744359536) | 35 × 39 | [原项](https://factordb.com/index.php?id=1100000013682130669) | [算式][s99] |
+| 100 | [14407980](https://factordb.com/sequences.php?aq=14407980&type=1) | 648 | [73 位](https://factordb.com/index.php?id=1100000013802871289) | 34 × 40 | [原项](https://factordb.com/index.php?id=1100000013802868974) | [算式][s100] |
 
 [s1]: splits.md#case-001
 [s2]: splits.md#case-002
@@ -277,6 +279,6 @@ a(2695) = 3742476924062030137288676614754869874646737486864154566741120349527470
 
 **One hundred complete term factorizations in aliquot sequences.** Published by 宋尚儒 (Shangru Song). OpenAI Codex (AI) selected the cases, calculated and verified the results, wrote the programs and drafted the text. Earlier terms and known factors come from FactorDB and its contributors.
 
-For each of 100 distinct starts, we split one unresolved 71–74 digit cofactor into two distinct primes. Each row gives a zero-based index and a link to the full calculation. The database still showed CF for all 100 terms and C for their unfactored remainders at the final pre-publication checks. This version records the factorizations and predicted successors before submission.
+For each of 100 distinct starts, we split one unresolved 71–74 digit cofactor into two distinct primes. Each row gives a zero-based index and a link to the full calculation. The first 98 splits have received credit. This version publishes two replacement cases and their predicted successors before reporting them. The original last two cases were credited to James Heinrich before we could report them. We excluded them and replaced them with the current cases 099 and 100.
 
-Use `python verify.py` for the offline mathematical checks. With python-flint installed, `python verify_paths.py` reconstructs 93,316 earlier transitions from the starting values. This record does not establish global priority or determine the long-term behavior of these sequences.
+Use `python verify.py` for the offline mathematical checks. With python-flint installed, `python verify_paths.py` reconstructs 93,660 earlier transitions from the starting values. This record does not establish global priority or determine the long-term behavior of these sequences.
