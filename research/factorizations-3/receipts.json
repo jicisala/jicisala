@@ -1,0 +1,43 @@
+{
+  "source": "https://factordb.com/rpc",
+  "method": "report_factors",
+  "github_commit_before_reporting": "3b05ef392fe2b5abda661c45387d8abe55d075ea",
+  "frontier_checked": 1797100382,
+  "reports": [
+    {
+      "cofactor_id": "1100000015988987186",
+      "before": "C",
+      "checked_at": "Sat, 12 Dec 2026 18:31:50 GMT",
+      "report": {
+        "status": "FF",
+        "created_ids": [
+          "1100000015989524789",
+          "1100000015989524790"
+        ],
+        "credited": 1
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:31:51 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "rechecked_at": "Sat, 12 Dec 2026 18:31:52 GMT",
+      "public_factors": [
+        {
+          "base": "139614475388343194153948955617642837118827",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989524789"
+        },
+        {
+          "base": "338403300354893341775985821931131917226524819273",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989524790"
+        }
+      ],
+      "expression": "2^427+35",
+      "term_id": "1100000000628288920",
+      "later_frontier": "432",
+      "displayed_credit": "Shangru Song"
+    }
+  ]
+}

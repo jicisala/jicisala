@@ -1,0 +1,111 @@
+{
+  "source": "https://factordb.com/rpc",
+  "method": "report_factors",
+  "github_commit_before_reporting": "6a110b87babc2e1dc541e696eff50b259ead89cf",
+  "frontier_checked": 1797100382,
+  "reports": [
+    {
+      "cofactor_id": "1100000013813189645",
+      "before": "C",
+      "checked_at": "Sat, 12 Dec 2026 18:25:31 GMT",
+      "report": {
+        "status": "FF",
+        "created_ids": [
+          "1100000015989441463",
+          "1100000015989441464"
+        ],
+        "credited": 0
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:25:32 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "rechecked_at": "Sat, 12 Dec 2026 18:25:33 GMT",
+      "public_factors": [
+        {
+          "base": "624178812902982155513814269",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989441463"
+        },
+        {
+          "base": "7548939623175927484442924320110220736587157093",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989441464"
+        }
+      ],
+      "expression": "Y(14,377)",
+      "term_id": "1100000013187692929",
+      "later_frontier": "383"
+    },
+    {
+      "cofactor_id": "1100000015988622561",
+      "before": "C",
+      "checked_at": "Sat, 12 Dec 2026 18:25:34 GMT",
+      "report": {
+        "status": "FF",
+        "created_ids": [
+          "1100000015989441838",
+          "1100000015989441839"
+        ],
+        "credited": 0
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:25:35 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "rechecked_at": "Sat, 12 Dec 2026 18:25:37 GMT",
+      "public_factors": [
+        {
+          "base": "5146493496391742807250473",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989441838"
+        },
+        {
+          "base": "7733293745457692435780195003922214368617640704321",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989441839"
+        }
+      ],
+      "expression": "21^91+91",
+      "term_id": "1100000015643919799",
+      "later_frontier": "93"
+    },
+    {
+      "cofactor_id": "1100000015989171611",
+      "before": "C",
+      "checked_at": "Sat, 12 Dec 2026 18:25:38 GMT",
+      "report": {
+        "status": "FF",
+        "created_ids": [
+          "1100000015989442168",
+          "1100000015989442169"
+        ],
+        "credited": 1
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:25:38 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "rechecked_at": "Sat, 12 Dec 2026 18:25:40 GMT",
+      "public_factors": [
+        {
+          "base": "1660175319896875296363424668205543247663",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989442168"
+        },
+        {
+          "base": "1756003770936086480604272410695145260157",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989442169"
+        }
+      ],
+      "expression": "20^90-21",
+      "term_id": "1100000007743734480",
+      "later_frontier": "91",
+      "displayed_credit": "Shangru Song"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "source": "https://factordb.com/rpc",
+  "method": "report_factors",
+  "github_commit_before_reporting": "4e21e19d54d7ed535981c3bc09ea66a2e95c4890",
+  "frontier_checked": 1797100382,
+  "reports": [
+    {
+      "cofactor_id": "1100000015986964258",
+      "before": "C",
+      "checked_at": "Sat, 12 Dec 2026 18:26:53 GMT",
+      "report": {
+        "status": "FF",
+        "created_ids": [
+          "1100000015989453780",
+          "1100000015989453782"
+        ],
+        "credited": 1
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:26:54 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "rechecked_at": "Sat, 12 Dec 2026 18:26:56 GMT",
+      "public_factors": [
+        {
+          "base": "159978780600519546809642840188859972510267",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989453780"
+        },
+        {
+          "base": "758409180442811346909441568004336393484626077",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989453782"
+        }
+      ],
+      "expression": "G(13,12)",
+      "term_id": "1100000012642888936",
+      "later_frontier": "13",
+      "displayed_credit": "Shangru Song"
+    },
+    {
+      "cofactor_id": "1100000014269217725",
+      "before": "C",
+      "checked_at": "Sat, 12 Dec 2026 18:26:57 GMT",
+      "report": {
+        "status": "FF",
+        "created_ids": [
+          "1100000015989454157",
+          "1100000015989454158"
+        ],
+        "credited": 0
+      },
+      "reported_at": "Sat, 12 Dec 2026 18:26:57 GMT",
+      "after": "FF",
+      "term_after": "FF",
+      "rechecked_at": "Sat, 12 Dec 2026 18:26:59 GMT",
+      "public_factors": [
+        {
+          "base": "74771598537828279371630363",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989454157"
+        },
+        {
+          "base": "17485200196086980523563942360096027473520167889445429142131893",
+          "exponent": 1,
+          "status": "PRP",
+          "fid": "1100000015989454158"
+        }
+      ],
+      "expression": "D(21571)",
+      "term_id": "1100000011816457607",
+      "later_frontier": "21572"
+    }
+  ]
+}

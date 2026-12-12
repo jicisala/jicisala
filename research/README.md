@@ -6,6 +6,9 @@
 
 | 问题 | 结果 | 研究笔记 |
 | --- | --- | --- |
+| [二元无重叠码](https://leapsinbounds.org/constants/binary-nonoverlapping-code-35/)的最大容量 | 计算得出长度 **35 至 40** 的六个最大值。长度 35 的新构造增加 **537,442** 个码字。 | [证明与程序](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap) · [长度 35 下界投稿](https://github.com/daniel-munro/leaps-in-bounds/pull/498) |
+| [OEIS A094350](https://oeis.org/A094350) 是否可用卢卡斯表示的末位判别？ | 给出充要条件，推得自然密度为 **2/5**，同时确定并列最大值出现的下标。 | [证明及核验](https://github.com/jicisala/jicisala/tree/main/research/lucas-digits) |
+| [5×5 无词方阵](https://rec-puzzles.org/challenges/#kingsmove)是否存在？ | 限定字母互异并使用 CSW24 词表时，最短词长为 3 时有解，为 2 时无解。 | [方阵与证明](https://github.com/jicisala/jicisala/tree/main/research/king-square) |
 | [1994 年的 32 字母谜题](https://rec-puzzles.org/challenges/#rp-category) | 用三个普通名词可解。若以姓氏为类别，两套名单共给出 765 种组合。 | [解答与穷举程序](https://github.com/jicisala/jicisala/tree/main/research/surname-anagram) |
 | [2⁴²⁷ + 35](https://factordb.com/index.php?id=1100000000628288920) 的完整分解 | 把最后一个 89 位合数分成两个素数。 | [完整分解及证书](https://github.com/jicisala/jicisala/tree/main/research/factorizations-3) |
 | 质数倒数幂和 G(13,12) 与互异分拆数 D(21571) | 分解剩余的 87 位和 88 位合数，并为每个素因子给出证书。 | [两个数列的分解](https://github.com/jicisala/jicisala/tree/main/research/factorizations-2) |
@@ -18,13 +21,30 @@
 
 上表两条短递推已有 Georg Fischer 的实现，见 [A137644](https://github.com/archmageirvine/joeis/blob/c755e55be77837a322de6409756cbfa4df734678/src/irvine/oeis/a137/A137644.java#L14) 和 [A137637](https://github.com/archmageirvine/joeis/blob/dc04ec50c975f35c16f88ec7d2964bc069b326a0/src/irvine/oeis/a137/A137637.java#L12)。笔记给出最优性证明。
 
+## FactorDB 公开记录
+
+六个余因子在提交前均为 `C`，提交后原数及余因子均为 `FF`。下表记录 2026 年 12 月 13 日北京时间 02:12:02 和 02:33:02 两次数据库刷新时，各数列首个未完全分解项的下标。[数据库的署名规则](https://factordb.com/api)要求拆分出的两个新因子都至少有 30 位。署名使用宋尚儒的拼音 **Shangru Song**。
+
+| 数列项 | 首个未解下标变化 | 公开署名 | 提交记录 |
+| --- | --- | --- | --- |
+| Y(14,377) | 377 → 383 | 较小因子为 27 位 | [第一批](factorizations/receipts.json) |
+| 21⁹¹ + 91 | 91 → 93 | 较小因子为 25 位 | [第一批](factorizations/receipts.json) |
+| 20⁹⁰ − 21 | 90 → 91 | [Shangru Song](https://factordb.com/index.php?id=1100000007743734480) | [第一批](factorizations/receipts.json) |
+| G(13,12) | 12 → 13 | [Shangru Song](https://factordb.com/index.php?id=1100000012642888936) | [第二批](factorizations-2/receipts.json) |
+| D(21571) | 21571 → 21572 | 较小因子为 26 位 | [第二批](factorizations-2/receipts.json) |
+| 2⁴²⁷ + 35 | 427 → 432 | [Shangru Song](https://factordb.com/index.php?id=1100000000628288920) | [第三批](factorizations-3/receipts.json) |
+
+每项仅补齐原下标对应的一个合数。下标跳跃可能包含已知分解的项。提交记录为所选返回字段的转录，公开页面可查现状，附带的素性证书可独立核对数学结论。
+
 ## English editions
 
+- [Exact sizes of binary non-overlapping codes of lengths 35 to 40](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap) gives six computer-assisted extremal results and a power series bound for an exact search.
+- [A Lucas-digit criterion for a nonsquare maximum](https://github.com/jicisala/jicisala/tree/main/research/lucas-digits) characterizes OEIS A094350 and proves its density.
+- [A wordless 5 × 5 square](https://github.com/jicisala/jicisala/tree/main/research/king-square) shows why admitting two-letter words changes the answer for a fixed dictionary.
 - [A surname solution to Presson’s anagram](https://github.com/jicisala/jicisala/tree/main/research/surname-anagram) gives three examples and counts the solutions over two lists of surnames.
 - [Complete factorization of 2⁴²⁷ + 35](https://github.com/jicisala/jicisala/tree/main/research/factorizations-3) supplies the two missing prime factors.
 - [Two more factorizations](https://github.com/jicisala/jicisala/tree/main/research/factorizations-2) covers a prime reciprocal sum and an entry of OEIS A000009.
 - [Three complete factorizations](https://github.com/jicisala/jicisala/tree/main/research/factorizations) includes the earlier factors, the six additional primes, and recursive primality certificates.
-
 - [Minimal recurrence widths for two binomial sums](https://github.com/jicisala/jicisala/tree/main/research/recurrences) covers two conjectures by R. J. Mathar, with a minimum-width theorem for a family of algebraic generating functions.
 - [A 23 × 23 double transposal square](https://github.com/jicisala/jicisala/tree/main/research/transposal) gives a construction for the rec.puzzles challenge and two counterexamples to a proposed criterion for symmetric squares.
 - [Coefficients of powers of a product of signed linear forms](https://github.com/jicisala/jicisala/tree/main/research/signed-products) derives the conjectured four-variable sum and extends it to every positive integer power of the product.

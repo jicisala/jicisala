@@ -26,3 +26,9 @@ The calculation used the quadratic sieve in FLINT 3.6.0 via the native library d
 The [verifier](verify.py) rebuilds the three terms, checks both levels of multiplication and certifies every prime, including all previously known factors. For each candidate p ≥ 10,000, [pratt.json](pratt.json) supplies a witness a and a full factorization of p − 1. The program recursively verifies those factors, checks a^(p−1) ≡ 1 (mod p), and checks gcd(a^((p−1)/q) − 1, p) = 1 for every prime q dividing p − 1. Thus a has order p − 1 modulo each prime divisor r of p. Since the order divides r − 1, necessarily r = p. Smaller candidates are tested by trial division.
 
 The mathematical checks run offline and are independent of changes to FactorDB.
+
+### Public database outcome
+
+The [named publication](https://github.com/jicisala/jicisala/tree/6a110b87babc2e1dc541e696eff50b259ead89cf/research/factorizations) preceded submission to FactorDB. The [submission record](receipts.json) transcribes selected fields from the public number records and the API responses. Long identifiers are stored as strings to keep all digits. Each remaining cofactor changed from `C` to `FF`, with two new factor IDs. The previously incomplete sequence terms also returned `FF`. The labels `PRP` in the immediate response indicate probable primes. The accompanying Lucas–Pratt certificates prove primality independently.
+
+The [public page for 20^90-21](https://factordb.com/index.php?id=1100000007743734480) credits **Shangru Song (宋尚儒)** for the [smaller new factor](https://factordb.com/index.php?id=1100000015989442168). [FactorDB's credit rule](https://factordb.com/api) requires that both new factors have at least 30 digits. The later frontier indices are from the table refreshed at 18:33:02 UTC on 12 December 2026.
