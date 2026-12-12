@@ -17,6 +17,10 @@ I work across LLM applications, agent infrastructure, risk systems, data pipelin
 - **[MCP Risk Lens](https://github.com/jicisala/mcp-risk-lens)** — offline static security review for MCP configurations, with deterministic risk rules, credential-safe evidence, HTML/JSON/SARIF reporting, and CI severity gates
 - **[serverice-dependency-checker](https://github.com/jicisala/serverice-dependency-checker)** — a lightweight Go utility for validating external service dependencies during application startup
 
+## Research notes
+
+[Public research notes and reproducible checks](https://github.com/jicisala/jicisala/tree/main/research) by 宋尚儒 cover combinatorics, number theory, and word puzzles. Each note describes the role of AI in the work.
+
 ## Current focus
 
 - Production-grade Agent evaluation and risk control

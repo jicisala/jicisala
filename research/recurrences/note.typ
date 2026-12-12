@@ -15,13 +15,13 @@
 #let key(body) = text(fill: teal, weight: "bold", body)
 #let shade(body) = block(width: 100%, above: 9pt, below: 10pt, fill: rgb("#eef6f4"), inset: (x: 12pt, y: 10pt), body)
 #let src(url, body) = link(url, underline(stroke: 0.4pt + teal, offset: 2pt, body))
-#let byline = [#text(size: 12pt, fill: teal, weight: "bold")[#who] #h(8pt) #text(size: 10.5pt, fill: soft)[13 December 2026 #h(5pt) / #h(5pt) Research note, version 1]]
+#let byline = [#text(size: 12pt, fill: teal, weight: "bold")[#who] #h(8pt) #text(size: 10.5pt, fill: soft)[13 December 2026 #h(5pt) / #h(5pt) Research note, version 2]]
 #let disclosure = [#v(1fr)#text(size: 10pt, fill: soft)[*Disclosure.* Published by #who. OpenAI Codex (AI) selected the problems, developed the arguments, wrote the note and code, and ran the checks. This work has not undergone peer review.]]
 
 #block(below: 10pt)[#text(size: 20pt, weight: "bold")[Minimal recurrence widths for two binomial sums]]
 #byline
 
-On 11 December 2026, R. J. Mathar proposed recurrences for two sums in the On-Line Encyclopedia of Integer Sequences (OEIS) \[1, 2\]. We prove both formulas, shorten each by one lag, and show that the shorter recurrences are optimal in width and then in polynomial degree. A general result gives the minimum width for every fixed row of OEIS A137634 \[3\].
+On 11 December 2026, R. J. Mathar proposed recurrences for two sums in the On-Line Encyclopedia of Integer Sequences (OEIS) \[1, 2\]. We prove both formulas and show that Georg Fischer’s shorter jOEIS recurrences \[4\] minimize width and then polynomial degree. A general result gives the minimum width for every fixed row of OEIS A137634 \[3\].
 
 #head[1. The two conjectures and shorter recurrences]
 Define $a_n$ (A137644) and $b_n$ (A137637) for $n>=0$ by
@@ -126,6 +126,8 @@ Both matrices are nonsingular. The vectors on page 1 therefore achieve the least
 #set text(size: 10.8pt)
 #set par(leading: 0.61em, spacing: 0.92em)
 \[1–3\] P. D. Hanna, OEIS entries #src("https://oeis.org/A137644")[A137644], #src("https://oeis.org/A137637")[A137637] and #src("https://oeis.org/A137634")[A137634]. The first two record Mathar's conjectures. See also the row formulas in #src("https://oeis.org/A137635")[A137635] and #src("https://oeis.org/A137636")[A137636], and V. Kruchinin's parametrization in \[1\].
+
+\[4\] G. Fischer, jOEIS implementations of #src("https://github.com/archmageirvine/joeis/blob/c755e55be77837a322de6409756cbfa4df734678/src/irvine/oeis/a137/A137644.java#L14")[A137644 (2025)] and #src("https://github.com/archmageirvine/joeis/blob/dc04ec50c975f35c16f88ec7d2964bc069b326a0/src/irvine/oeis/a137/A137637.java#L12")[A137637 (2023)]. Reversing the list of lag polynomials and changing the overall sign gives $A_3$ and $B_4$ exactly.
 
 For related methods see R. J. Mathar, #src("https://arxiv.org/abs/2109.02112")[_P-finite Recurrences From Generating Functions with Roots of Polynomials_], Example 2, and D. Dumitrașcu and L. Suciu, #src("https://arxiv.org/abs/2607.25160")[arXiv:2607.25160], p. 16, on singularities and width.
 

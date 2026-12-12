@@ -1,6 +1,6 @@
 # Minimal recurrence widths for two binomial sums
 
-**宋尚儒** · 2026-12-13 · Research note v1 · 未经同行评审
+**宋尚儒** · 2026-12-13 · Research note v2 · 未经同行评审
 
 [四页证明 / Full proof](output/pdf/recurrences.pdf) · [可编辑源稿 / Typst](note.typ) · [符号验证 / Python](verify.py)
 
@@ -13,7 +13,7 @@ R. J. Mathar 于 2026 年 12 月 11 日在整数数列数据库 OEIS 中提出�
 | [A137644](https://oeis.org/A137644) | 1, 3, 16, 95, 591, 3780 | 4 | **3** | 3 |
 | [A137637](https://oeis.org/A137637) | 1, 6, 32, 170, 899, 4764 | 5 | **4** | 4 |
 
-这里的最小性针对从某一项起成立的齐次线性递推，系数可以是复系数多项式。减少滞后需要提高系数次数。论文第一页的浅绿色公式是两条缩短后的递推。
+这里的最小性针对从某一项起成立的齐次线性递推，系数可以是复系数多项式。减少滞后需要提高系数次数。**先例说明**　第一页浅绿色区域中的两个短递推已见于 Georg Fischer 的 jOEIS 代码，[A137644（2025）](https://github.com/archmageirvine/joeis/blob/c755e55be77837a322de6409756cbfa4df734678/src/irvine/oeis/a137/A137644.java#L14) 与 [A137637（2023）](https://github.com/archmageirvine/joeis/blob/dc04ec50c975f35c16f88ec7d2964bc069b326a0/src/irvine/oeis/a137/A137637.java#L12)。将系数按相反的滞后顺序排列并整体变号，逐个多项式都相同。本文给出它们的有效性与最优性证明。
 
 **为什么不能再短？** 把递推改写成作用在生成函数上的微分算子。若只回看 $w$ 项，最高阶导数对应的欧拉算子系数就是次数不超过 $w$ 的非零多项式。对第一条数列，三个不同的临界值迫使这个多项式有三个根。对第二条，根号带来三个根，分离出的代数项在 $-1$ 处的极点又迫使它有第四个根。最后用两个整数矩阵的非零行列式排除更低的系数次数。
 
@@ -21,7 +21,7 @@ R. J. Mathar 于 2026 年 12 月 11 日在整数数列数据库 OEIS 中提出�
 
 ## Results and scope
 
-Theorem 1 proves Mathar's two conjectured recurrences by exact rational identities. It gives width-minimal alternatives and proves degree minimality at those widths. The original conjectures are recorded in the OEIS source snapshots for [A137644](https://github.com/oeis/oeisdata/blob/ee8c2ae176a4248f9cf5012ca3b9170db0c9bfcc/seq/A137/A137644.seq#L13) and [A137637](https://github.com/oeis/oeisdata/blob/ee8c2ae176a4248f9cf5012ca3b9170db0c9bfcc/seq/A137/A137637.seq#L8).
+Theorem 1 proves Mathar's two conjectured recurrences by exact rational identities. It proves that the shorter recurrences already implemented by Georg Fischer in jOEIS for [A137644](https://github.com/archmageirvine/joeis/blob/c755e55be77837a322de6409756cbfa4df734678/src/irvine/oeis/a137/A137644.java#L14) and [A137637](https://github.com/archmageirvine/joeis/blob/dc04ec50c975f35c16f88ec7d2964bc069b326a0/src/irvine/oeis/a137/A137637.java#L12) minimize width, then polynomial degree. The original conjectures are recorded in the OEIS source snapshots for [A137644](https://github.com/oeis/oeisdata/blob/ee8c2ae176a4248f9cf5012ca3b9170db0c9bfcc/seq/A137/A137644.seq#L13) and [A137637](https://github.com/oeis/oeisdata/blob/ee8c2ae176a4248f9cf5012ca3b9170db0c9bfcc/seq/A137/A137637.seq#L8).
 
 Theorem 2 covers any polynomial $P$ with $P(0)\ne0$ and squarefree $D=1-4xP^2$. For a positive integer $r$, the coefficients of
 

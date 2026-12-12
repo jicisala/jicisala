@@ -24,7 +24,7 @@ B5 = [
     4*(310*n**2-696*n+291),
     2*(79*n-63)*(2*n-5),
 ]
-# Width-minimal replacements.
+# Shorter formulas already in Georg Fischer's jOEIS implementations (see README).
 A3 = [
     -5*n*(n-1)*(70*n-113),
     24*(n-1)*(105*n**2-222*n+86),

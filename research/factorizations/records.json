@@ -1,0 +1,118 @@
+{
+  "source_rpc": "https://factordb.com/rpc",
+  "frontier_timestamp": "2026-12-12T18:12:02Z",
+  "get_number_http_date": "Sat, 12 Dec 2026 18:14:30 GMT",
+  "cases": [
+    {
+      "expression": "Y(14,377)",
+      "table": {
+        "formula": "Y(14,n)",
+        "frontier": {
+          "kind": "CF",
+          "n": "377",
+          "open_count": 1,
+          "open_digits": 73
+        },
+        "name": "m-step Lucas Y(14,n)"
+      },
+      "term_id": "1100000013187692929",
+      "value": "304305316303751541319726948555775101595054283613590178605069507760933962220966033227376811926543322381836890649451",
+      "term_status": "CF",
+      "known_factors_with_multiplicity": [
+        "1237",
+        "85691",
+        "1390858569757",
+        "438053024775699560737"
+      ],
+      "previous_credits": {},
+      "cofactor_id": "1100000013813189645",
+      "cofactor": "4711888172670235857016772822165580704311823638775027040358847091527960017",
+      "cofactor_status": "C",
+      "rechecked_status": "C",
+      "split": [
+        "624178812902982155513814269",
+        "7548939623175927484442924320110220736587157093"
+      ],
+      "split_id_kinds": [
+        "expr",
+        "expr"
+      ]
+    },
+    {
+      "expression": "21^91+91",
+      "table": {
+        "formula": "b^n+n",
+        "frontier": {
+          "kind": "CF",
+          "n": "91",
+          "open_count": 1,
+          "open_digits": 74
+        },
+        "name": "Generalized dual Cullen number",
+        "parm": "&b=21&v=n"
+      },
+      "term_id": "1100000015643919799",
+      "value": "2098726376889212868660355885811966828020438449676320176711858938846542527395289316151812243748880470758800057447538319912",
+      "term_status": "CF",
+      "known_factors_with_multiplicity": [
+        "2",
+        "2",
+        "2",
+        "7",
+        "13597",
+        "2338576859",
+        "29614002799082818135421094531253"
+      ],
+      "previous_credits": {
+        "29614002799082818135421094531253": "Golem.Network/OneMoreCurve.com"
+      },
+      "cofactor_id": "1100000015988622561",
+      "cofactor": "39799345966684955865049292492138596161319471445288301674994931889180393833",
+      "cofactor_status": "C",
+      "rechecked_status": "C",
+      "split": [
+        "5146493496391742807250473",
+        "7733293745457692435780195003922214368617640704321"
+      ],
+      "split_id_kinds": [
+        "expr",
+        "expr"
+      ]
+    },
+    {
+      "expression": "20^90-21",
+      "table": {
+        "formula": "20^k-21",
+        "frontier": {
+          "kind": "CF",
+          "n": "90",
+          "open_count": 1,
+          "open_digits": 79
+        },
+        "name": "Dual Williams number of the third kind base 20"
+      },
+      "term_id": "1100000007743734480",
+      "value": "1237940039285380274899124223999999999999999999999999999999999999999999999999999999999999999999999999999999999999999979",
+      "term_status": "CF",
+      "known_factors_with_multiplicity": [
+        "424639326325420830050610746675149513769"
+      ],
+      "previous_credits": {
+        "424639326325420830050610746675149513769": "Golem.Network/OneMoreCurve.com"
+      },
+      "cofactor_id": "1100000015989171611",
+      "cofactor": "2915274122153936704022379109382396867658901521114579206863761645076210817263091",
+      "cofactor_status": "C",
+      "rechecked_status": "C",
+      "split": [
+        "1660175319896875296363424668205543247663",
+        "1756003770936086480604272410695145260157"
+      ],
+      "split_id_kinds": [
+        "expr",
+        "expr"
+      ]
+    }
+  ],
+  "recheck_http_date": "Sat, 12 Dec 2026 18:17:49 GMT"
+}
