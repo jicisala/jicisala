@@ -6,7 +6,7 @@
 
 | 问题 | 结果 | 研究笔记 |
 | --- | --- | --- |
-| [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 100 个新问题 | 分解 100 个余因子，给出 200 个素因子与 100 个下一项预测。 | [100 项汇总与证明](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100) · [逐项算式](https://github.com/jicisala/jicisala/blob/main/research/aliquot-100/splits.md) |
+| [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 100 个新问题 | 100 个余因子全部分解，100 个原项页面均显示 **Shangru Song**。下一项全部与预先公布的数值相符。 | [100 项汇总与证明](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100) · [逐项算式](https://github.com/jicisala/jicisala/blob/main/research/aliquot-100/splits.md) |
 | [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 30 个未分解合数 | 30 条数列各前进一步，60 个新素因子均已确认。30 个原项页面均署名 **Shangru Song**。 | [30 个结果与复算程序](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) |
 | [二元无重叠码](https://leapsinbounds.org/constants/binary-nonoverlapping-code-35/)的最大容量 | 计算得出长度 **35 至 40** 的六个最大值。长度 35 的新构造增加 **537,442** 个码字。 | [证明与程序](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap) · [长度 35 下界投稿](https://github.com/daniel-munro/leaps-in-bounds/pull/498) |
 | [OEIS A094350](https://oeis.org/A094350) 是否可用卢卡斯表示的末位判别？ | 给出充要条件，推得自然密度为 **2/5**，同时确定并列最大值出现的下标。 | [证明及核验](https://github.com/jicisala/jicisala/tree/main/research/lucas-digits) |
@@ -25,6 +25,8 @@
 
 ## FactorDB 公开记录
 
+最新一批[100 项分解](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100)均获原库署名。每项可查[前 98 项算式与预测](https://github.com/jicisala/jicisala/blob/49b58c73f99b16a4713bb7165535a948e3f78f5f/research/aliquot-100/splits.md)、[两项补充记录](https://github.com/jicisala/jicisala/commit/188710b4707625eb1aaf4371ad341e3bf925d323)、[回执摘录](https://github.com/jicisala/jicisala/blob/main/research/aliquot-100/receipts.json)和[公开记录核验程序](https://github.com/jicisala/jicisala/blob/main/research/aliquot-100/check_public.py)。
+
 上一批[30 条真因数和数列的公开记录](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30)列出每条数列的起点、原下标和署名链接。[上报回执](https://github.com/jicisala/jicisala/blob/main/research/aliquot-30/receipts.json)可与[上报前的分解与下一项预测](https://github.com/jicisala/jicisala/commit/25c784c353059541f91fe99d5ae87a08496de628)交叉核对。
 
 此前三批的六个余因子在提交前均为 `C`，提交后原数及余因子均为 `FF`。下表记录 2026 年 12 月 13 日北京时间 02:12:02 和 02:33:02 两次数据库刷新时，各数列首个未完全分解项的下标。[数据库的署名规则](https://factordb.com/api)要求拆分出的两个新因子都至少有 30 位。署名使用宋尚儒的拼音 **Shangru Song**。
@@ -42,7 +44,7 @@
 
 ## English editions
 
-- [One hundred more aliquot term factorizations](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100) provides 200 prime factors, 100 predicted successors and offline verification for 100 distinct starting values.
+- [One hundred more aliquot term factorizations](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100) gives 200 prime factors and 100 confirmed successors. Each original term page credits Shangru Song.
 - [Thirty term factorizations in aliquot sequences](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) gives 30 complete factorizations, the next terms, primality certificates and offline checks from the starting values.
 - [Exact sizes of binary non-overlapping codes of lengths 35 to 40](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap) gives six computer-assisted extremal results and a power series bound for an exact search.
 - [A Lucas-digit criterion for a nonsquare maximum](https://github.com/jicisala/jicisala/tree/main/research/lucas-digits) characterizes OEIS A094350 and proves its density.
