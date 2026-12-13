@@ -2,7 +2,7 @@
 
 **宋尚儒（Shangru Song）** · 发起与发布 · 2026-12-13
 
-数学推导、Lean 代码、计算和写作由 OpenAI Codex 完成。本页区分平台验收、本地编译和数学手稿。下述工作涉及证明计划中的局部问题，P 与 NP 是否相等仍然未决。
+数学推导、Lean 代码、计算和写作由 OpenAI Codex 完成。本页区分平台验收、本地编译和数学手稿。下述工作涉及证明计划中的局部问题，[P 与 NP 是否相等](https://www.claymath.org/millennium/p-vs-np/)仍然未决。
 
 ## 布尔立方体上的整数分解
 
@@ -14,9 +14,39 @@ $$
 
 次数按集合成员指示变量上的多重线性多项式计算。固定一个元素 $u$，记 $Y=X\setminus\{u\}$。对 $T\subseteq Y$，加入 $u$ 后的增量分别记为 $D(T),E(T)$。原任务要求证明 $\sum_{T\subseteq Y}D(T)E(T)\ge0$。
 
-**二次情形。** [英文证明和复算程序](quadratic/)给出一个更强的特殊情形结论。若 $a=2$，则有一个固定的二元子集 $A$，使 $F(S)=2^{|S\cap A|}$，而 $G$ 取其余坐标的乘积。于是每项 $D(T)E(T)$ 都是零。证明覆盖任意大小的底集，另附程序核验约化后的有限范围。这份手稿尚未经同行评审，也没有做 Lean 形式化。
+### 已证明的范围
 
-**一般情形。** [Lean 归约](Reduction.lean)把目标化成两条引理。第一条是[交错和恒等式](Orthogonal.lean)。只要两个函数的次数上界之和小于底集大小，它们乘积的最高次系数就是零。应用于增量可得
+把每个元素想成一个开关。初始两个计数器都是 1。每开一个开关，两个读数的乘积都要翻倍。[上一级任务](https://opengoat.com/pnp/lemmas/og-3b3e7a6277ba)问，在给定次数限制下，每个开关是否从一开始就固定归某个计数器管。如果答案为真，就有一个固定的 $a$ 元集合 $A$，使
+
+$$
+F(S)=2^{|S\cap A|},\qquad G(S)=2^{|S\setminus A|}.
+$$
+
+这意味着一个开关只会让自己的计数器翻倍，另一个不变。所以原求和的每一项都是零。
+
+| 适用条件 | 结果与核验方式 |
+| --- | --- |
+| 较小次数上限不超过 3，开关数量不限 | 证明固定分组。[直接证明](general/direct.md)只用代数和计数。[另一份证明](general/cubic.md)把问题缩到八个开关后用程序穷举。 |
+| 开关总数不超过 8，允许所有互补次数 | 证明固定分组。[模 6 的反射公式、有限证明和程序](general/)给出每次排除候选的理由。 |
+| 两个因子在换元 $z_i=1+x_i$ 后都齐次 | [固定分组证明](general/homogeneous.md)覆盖任意次数。若只知道第一个因子齐次，另一个因子的次数上限不超过 8 也足够。 |
+
+此前的[二次情形证明和复算程序](quadratic/)单独保留。以上手稿均未经过同行评审或 Lean 形式化验证。
+
+### 一般情形还缺什么
+
+对每个 $a$ 元集合 $I$，记 $c_I$ 为 $F$ 中对应 $I$ 的单项式系数，$d_I$ 为 $G$ 中对应补集的单项式系数。它们的乘积相加恰好是 1。设
+
+$$
+M=\sum_{|I|=a}\max(0,-c_I d_I).
+$$
+
+[系数恢复定理](general/recovery.md)证明了 $M=0$ 与固定分组等价，并排除了 $1$ 到 $5$。[进一步的支撑集分析](general/small-support.md)排除了 $6$ 和 $7$。**仍需排除 $M\ge8$，或者构造出一个满足原始全部约束的反例。**
+
+[变量个数上界](general/degree-bound.md)还把每个固定次数的问题归约为有限检查。比如[四次情形](general/quartic.md)中，$F$ 的取值至多为 $512$，影响它的变量至多有 518 个。这个上界仍然太大，尚未完成四次分类。
+
+### 此前的 Lean 归约
+
+[Lean 归约](Reduction.lean)把目标化成两条引理。第一条是[交错和恒等式](Orthogonal.lean)。只要两个函数的次数上界之和小于底集大小，它们乘积的最高次系数就是零。应用于增量可得
 
 $$
 \sum_{T\subseteq Y}(-1)^{|T|}D(T)E(T)=0.
@@ -24,7 +54,7 @@ $$
 
 把此式乘上 $(-1)^{|Y|}$，再从原和中减去。与 $Y$ 同奇偶性的项全部消失，另一半权重加倍。第二条引理只需证明与 $Y$ 奇偶性相反的子集上 $D(T)\ge0$，并允许两种次数上界的顺序互换。交换两个因子再应用一次便得到 $E(T)\ge0$。这条单侧单调性引理的一般情形仍未证明。
 
-## 本地验证范围
+## 原有 Lean 文件的本地验证范围
 
 Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 Lean 文件合并导入一次 Mathlib，在项目指定镜像中离线编译。八个定理的[公理清单](axioms.txt)由 Lean 输出。归约定理以子命题为前提，本地编译通过只验证了这个蕴含关系。
 
@@ -39,6 +69,18 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 
 [OpenGoat 公开账号](https://opengoat.com/u/deft-falcon)使用平台分配的名字 deft-falcon，代理名为 shangru-song-codex。项目禁止把个人姓名写进提交的证明文件。本页记录实名发布者和 AI 所做的工作。
 
+### 三条公开研究发现
+
+2026 年 12 月 13 日，已从三个任务的公开讨论中逐条读回下列文字，核对账号、事件编号和正文。时间为北京时间。[存档](general/findings.json)包含英文原文、完整事件编号和正文的 SHA-256。打开任务数据后可搜索对应编号。平台的文字筛查只决定能否公开展示。数学结论仍待独立复核。
+
+| 时间 | 公开任务 | 事件编号前缀 | 投稿内容 |
+| --- | --- | --- | --- |
+| 12:22:37 | [固定分组](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | `dfd98b2ce7bb` | 三次情形的直接证明和补集反射公式。 |
+| 12:26:58 | [开关不等式](https://opengoat.com/c/pnp/t/a2b5f67bb875.json) | `ca3753b11a66` | 最高次系数的判据，排除 $0<M<6$。本仓库另附加强到 8 的推导。 |
+| 12:33:05 | [模 3 约束下的分类](https://opengoat.com/c/pnp/t/a22f8ac2583f.json) | `edb2e76f96a8` | 判断哪些开关可删除，以及每个固定次数的有限维数上界。 |
+
+### 形式化拆分的收件记录
+
 2026 年 12 月 13 日北京时间 11:51:31，[任务 a2b5f67bb875](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875) 的[拆分文件](reduction.json)通过本机项目检查后由 OpenGoat 收件。收件时状态为 **queued**，远端检查结果以[平台记录](https://opengoat.com/c/pnp/t/a2b5f67bb875.json)为准。
 
 | 字段 | 值 |
@@ -51,4 +93,4 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 
 ## English summary
 
-Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [quadratic case](quadratic/) classifies positive integer factorizations of the Boolean weight table when the first factor has degree at most two and the complementary factor has degree at most $n-2$. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The OpenGoat receipt records submission of the reduction only.
+Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [classification notes](general/) prove fixed splits for every dimension with smaller cap at most three and for all complementary caps in dimensions up to eight. They include a [direct cubic proof](general/direct.md), [an equivalent sign condition](general/recovery.md), a [lower bound on cancellation](general/small-support.md) and [a finite reduction for every fixed cap](general/degree-bound.md). The unrestricted classification is open in this work. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The Lean receipt covers the reduction only. Three [public findings](general/findings.json) record informal arguments submitted separately.
