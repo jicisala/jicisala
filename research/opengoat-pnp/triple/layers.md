@@ -10,7 +10,7 @@ Use the [quintet hypotheses](quintets.md), including $|A|=5$, and assume $b\equi
 
 The case $b=5$ is already covered by the [ten-coordinate classification](../mixed/). Take $b\ge8$ below.
 
-**Follow-up.** The [all-blue exclusion](blue4.md) and [single-red exclusion](oneblue.md) settle every case above eight. For [eight blues](eightblue.md), only the all-blue four-sets still need checking in addition to quintets.
+**Follow-up.** The [all-blue exclusion](blue4.md) and [single-red exclusion](oneblue.md) settle every case above eight. For [eight blues](eightblue.md), only [61 of the 70 all-blue four-sets](smallblue.md) still need checking in addition to quintets.
 
 ## The pair graph
 
