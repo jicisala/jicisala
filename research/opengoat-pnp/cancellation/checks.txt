@@ -1,0 +1,33 @@
+python -B products.py
+8 10 {'character': 1, 'four': 2, 'outside +9': 1, 'seven': 3, 'ten label check': 1, 'ten residues': 1, 'thirteen residues': 1}
+9 12 {'character': 2, 'four': 4, 'seven': 3, 'ten label check': 1, 'ten residues': 1, 'thirteen residues': 1}
+10 21 {'four': 6, 'seven': 7, 'sixteen': 1, 'ten residues': 4, 'thirteen label check': 1, 'thirteen residues': 2}
+11 24 {'four': 8, 'seven': 8, 'sixteen': 1, 'ten residues': 4, 'thirteen label check': 2, 'thirteen residues': 1}
+Five lists passed to the label checks.
+
+python -B ten.py
+origin cases at_zero spanning rank6 rank5
+7 1344 442 320 200 120
+15 1344 442 320 200 120
+
+python -B nine.py
+origin cases at_zero bases rank6 rejected
+7 64 42 5640 5640 5640
+15 64 42 0 0 0
+
+python -B trio.py
+origin formulas at_zero bases nonzero zero
+0 400 126 5616 0 240
+3 400 126 0 0 0
+4 400 126 4904 0 48
+
+python -B eleven.py
+origin formulas at_zero bases rank3 rejected
+0 16 10 3840 3840 3840
+3 16 10 0 0 0
+4 16 10 4240 4240 4240
+
+python -B six_vertices.py
+Assignments before the four-set tests 1048576
+Assignments after the four-set tests 87
+Triple sum and count after the five-set tests [(8, 4), (38, 6), (40, 2)]

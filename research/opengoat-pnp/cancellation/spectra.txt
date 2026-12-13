@@ -1,0 +1,6 @@
+m=13 d=4 profiles (12,1)
+m=13 d=5 profiles (0,1)
+m=13 d=6 profiles none
+m=16 d=6 profiles (0,0)
+m=16 d=7 profiles none
+m=16 d=8 profiles none

@@ -10,6 +10,8 @@ $$
 
 Degree is that of the multilinear polynomial on membership indicators. Write $F(S)=2^{h(S)}$, where $0\le h(S)\le |S|$, and $\bar S=X\setminus S$.
 
+**Follow-up.** A [later note](../cancellation/) raises the necessary negative mass from eight to twelve, rules out common supports of affine dimension at most three, and improves the one-factor homogeneity result. The arguments below remain the baseline for that note.
+
 ## Results and limitations
 
 The [classification problem](https://opengoat.com/pnp/lemmas/og-3b3e7a6277ba) asks whether there must be a single set $A\subseteq X$ of size $a$ such that $h(S)=|S\cap A|$ for all $S$. We call this a fixed split. The following arguments treat separate parts of this question.

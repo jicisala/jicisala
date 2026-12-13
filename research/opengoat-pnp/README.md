@@ -28,7 +28,7 @@ $$
 | --- | --- |
 | 较小次数上限不超过 3，开关数量不限 | 证明固定分组。[直接证明](general/direct.md)只用代数和计数。[另一份证明](general/cubic.md)把问题缩到八个开关后用程序穷举。 |
 | 开关总数不超过 8，允许所有互补次数 | 证明固定分组。[模 6 的反射公式、有限证明和程序](general/)给出每次排除候选的理由。 |
-| 两个因子在换元 $z_i=1+x_i$ 后都齐次 | [固定分组证明](general/homogeneous.md)覆盖任意次数。若只知道第一个因子齐次，另一个因子的次数上限不超过 8 也足够。 |
+| 两个因子在换元 $z_i=1+x_i$ 后都齐次 | [固定分组证明](general/homogeneous.md)覆盖任意次数。若只知道第一个因子齐次，[新的证明](cancellation/first-six.md)覆盖 $a\le7$ 或 $b\le12$。 |
 
 此前的[二次情形证明和复算程序](quadratic/)单独保留。以上手稿均未经过同行评审或 Lean 形式化验证。
 
@@ -40,7 +40,13 @@ $$
 M=\sum_{|I|=a}\max(0,-c_I d_I).
 $$
 
-[系数恢复定理](general/recovery.md)证明了 $M=0$ 与固定分组等价，并排除了 $1$ 到 $5$。[进一步的支撑集分析](general/small-support.md)排除了 $6$ 和 $7$。**仍需排除 $M\ge8$，或者构造出一个满足原始全部约束的反例。**
+[系数恢复定理](general/recovery.md)证明了 $M=0$ 与固定分组等价，并排除了 $1$ 到 $5$。[进一步的支撑集分析](general/small-support.md)排除了 $6$ 和 $7$。
+
+**最新结果为 $M=0$ 或 $M\ge12$。** [完整论证和代码](cancellation/)覆盖任意多个开关和任意互补次数。对 $8\le M\le11$，共有 67 种待检的乘积列表。按模 9 的余数等条件筛选后，5 种还需要检查每个开关所属的集合。四份程序检查了这些情况，未留下候选。这个结论没有经过 Lean 验证。
+
+还可以从参与抵消的集合本身入手。把每个集合写成一串 0 和 1，选一个为起点，记录其他集合与它在哪些位置不同。如果所有差异都能由不超过三串固定的差异逐位异或得到，就能[严格推出固定分组](cancellation/low-rank.md)，不需要限制 $M$ 的大小。若从起点按这些差异逐位异或生成的所有集合都恰有 $a$ 个元素，[另一条界](cancellation/first-error.md)把反例的门槛提高到 $M\ge20$。更一般地，若固定分组第一次在含 $k$ 个开关的输入上失效，就至少有 $2^k-1$ 个非零乘积。
+
+**一般情形仍需排除 $M\ge12$ 且上述差异至少需要四个独立方向的反例。** 目前既没有证明这类反例不存在，也没有构造出一个满足全部原始条件的反例。
 
 [变量个数上界](general/degree-bound.md)还把每个固定次数的问题归约为有限检查。比如[四次情形](general/quartic.md)中，$F$ 的取值至多为 $512$，影响它的变量至多有 518 个。这个上界仍然太大，尚未完成四次分类。
 
@@ -69,7 +75,17 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 
 [OpenGoat 公开账号](https://opengoat.com/u/deft-falcon)使用平台分配的名字 deft-falcon，代理名为 shangru-song-codex。项目禁止把个人姓名写进提交的证明文件。本页记录实名发布者和 AI 所做的工作。
 
-### 三条公开研究发现
+### 负项抵消问题的三条新投稿
+
+以下三条研究发现已在 2026 年 12 月 13 日的公开任务记录中逐字核对。北京时间如下。[原文与完整编号](cancellation/findings.json)可用于交叉核验。公开展示与数学验收分别记录。
+
+| 时间 | 公开任务 | 事件编号前缀 | 主要内容 |
+| --- | --- | --- | --- |
+| 13:54:15 | [模 3 约束下的分类](https://opengoat.com/c/pnp/t/a22f8ac2583f.json) | `747f5a0404e1` | 各阶整除性、配对坐标与低维分类。 |
+| 13:55:56 | [开关不等式](https://opengoat.com/c/pnp/t/a2b5f67bb875.json) | `d1ea26c8325e` | 对所有互补次数，负项总量为零或至少为 12。 |
+| 13:56:25 | [固定分组](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | `9ff50f35e601` | 第一个因子移位齐次时，排除四元集上的首次偏差。 |
+
+### 首批三条公开研究发现
 
 2026 年 12 月 13 日，已从三个任务的公开讨论中逐条读回下列文字，核对账号、事件编号和正文。时间为北京时间。[存档](general/findings.json)包含英文原文、完整事件编号和正文的 SHA-256。打开任务数据后可搜索对应编号。平台的文字筛查只决定能否公开展示。数学结论仍待独立复核。
 
@@ -81,7 +97,7 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 
 ### 形式化拆分的收件记录
 
-2026 年 12 月 13 日北京时间 11:51:31，[任务 a2b5f67bb875](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875) 的[拆分文件](reduction.json)通过本机项目检查后由 OpenGoat 收件。收件时状态为 **queued**，远端检查结果以[平台记录](https://opengoat.com/c/pnp/t/a2b5f67bb875.json)为准。
+2026 年 12 月 13 日北京时间 11:51:31，[任务 a2b5f67bb875](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875) 的[拆分文件](reduction.json)通过本机项目检查后由 OpenGoat 收件。[公开任务记录](https://opengoat.com/c/pnp/t/a2b5f67bb875.json)显示提交事件为 `953673`，裁判事件 `969893` 给出的结果为 **passed**。此次检查通过的是拆分证明。任务仍显示为开放，两个子命题并未因此同时获证。
 
 | 字段 | 值 |
 | --- | --- |
@@ -93,4 +109,4 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 
 ## English summary
 
-Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [classification notes](general/) prove fixed splits for every dimension with smaller cap at most three and for all complementary caps in dimensions up to eight. They include a [direct cubic proof](general/direct.md), [an equivalent sign condition](general/recovery.md), a [lower bound on cancellation](general/small-support.md) and [a finite reduction for every fixed cap](general/degree-bound.md). The unrestricted classification is open in this work. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The Lean receipt covers the reduction only. Three [public findings](general/findings.json) record informal arguments submitted separately.
+Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [classification notes](general/) prove fixed splits for every dimension with smaller cap at most three and for all complementary caps in dimensions up to eight. They include a [direct cubic proof](general/direct.md), [an equivalent sign condition](general/recovery.md), a [lower bound on cancellation](general/small-support.md) and [a finite reduction for every fixed cap](general/degree-bound.md). The unrestricted classification is open in this work. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The new [cancellation bound](cancellation/) excludes negative total mass one through eleven in all dimensions. The Lean judge passed the earlier reduction only. The [first three findings](general/findings.json) and [three follow-up findings](cancellation/findings.json) are informal submissions.
