@@ -6,7 +6,7 @@
 
 | 问题 | 结果 | 研究笔记 |
 | --- | --- | --- |
-| [OpenGoat 的 P vs NP 子任务](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875) | 较小次数不超过 3 时证明固定分组。任意次数下，若有反例，最高次系数的负乘积绝对值之和至少为 12。一般情形待解。 | [参与记录、负项抵消界及核验程序](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp) |
+| [OpenGoat 的 P vs NP 子任务](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875) | 扣除固定列和互补列对后，只要一侧剩余次数不超过 3，就能证明固定分组，抵消总量不限。一般情形待解。 | [参与记录、配对证明及核验程序](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp) |
 | [经典无重叠码能否在无穷多个长度上达到最大容量？](https://arxiv.org/pdf/2611.21913v2#page=3) | 提出肯定证明。固定字母表时，前 N 个长度中有 Θ(√N) 个达到最大容量。另给出[最优对数修正项](https://github.com/Crazykimwipe/non-overlapping-codes-second-order)的上界证明。 | [研究预印本、证明及数值核验](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap-asymptotics) |
 | [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 100 个新问题 | 100 个余因子全部分解，100 个原项页面均显示 **Shangru Song**。下一项全部与预先公布的数值相符。 | [100 项汇总与证明](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100) · [逐项算式](https://github.com/jicisala/jicisala/blob/main/research/aliquot-100/splits.md) |
 | [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 30 个未分解合数 | 30 条数列各前进一步，60 个新素因子均已确认。30 个原项页面均署名 **Shangru Song**。 | [30 个结果与复算程序](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) |
@@ -46,7 +46,7 @@
 
 ## English editions
 
-- [Fixed splits of the Boolean weight table](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp/general) gives a direct proof through degree three and partial results for higher degrees from the [OpenGoat P vs NP project](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp). The general switch problem remains open in these notes.
+- [Fixed splits of the Boolean weight table](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp/uniform) gives a proof for arbitrary cancellation mass when one degree cap falls to at most three after removing fixed and paired columns. The question comes from the [OpenGoat P vs NP project](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp). The general switch problem remains open in these notes.
 - [When are Gilbert–Levenshtein codes optimal?](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap-asymptotics) proposes a proof of exact optimality on infinitely many intervals and determines the logarithmic correction to the maximum size of a non-overlapping code.
 - [One hundred more aliquot term factorizations](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100) gives 200 prime factors and 100 confirmed successors. Each original term page credits Shangru Song.
 - [Thirty term factorizations in aliquot sequences](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) gives 30 complete factorizations, the next terms, primality certificates and offline checks from the starting values.
