@@ -26,6 +26,8 @@ $$
 
 | 适用条件 | 结果与核验方式 |
 | --- | --- |
+| 原始开关总数为 10，允许所有互补次数 | 若单点分组适用于全部两点输入，就适用于所有输入。[4 对 6](frontier/quartic10.md)和[5 对 5](frontier/balanced.md)给出整数证书。五五情形只需两点指数奇偶性正确。 |
+| 原表指数奇偶性始终符合单点分组，删去固定列和互补列对后较小一侧至多剩 5 个 | [六个活跃坐标的下界](frontier/active5.md)与[整数恢复](frontier/reduction.md)推出固定分组。 |
 | 扣除固定列和互补列对后，每行剩余的 1 或 0 不超过 3 个 | [任意抵消总量下的固定分组证明](uniform/matching.md)，原来的次数、列对数量和差异维数均不限。 |
 | 扣除后每行剩余的 1 和 0 合计不超过 9 个 | [九个开关的模 63 分类](unpaired/nine.md)和[恢复任意多对开关的证明](unpaired/lift4.md)排除了 4 对 4、4 对 5 及对称情形。 |
 | 扣除后一侧次数为 4，另一侧不限 | 若[两三个开关的输入都符合单开关分组](unpaired/triples.md)，或[至多六个开关能改变前者的模 7 余数](unpaired/finite.md)，也能证明固定分组。 |
@@ -69,6 +71,12 @@ $$
 
 [变量个数上界](general/degree-bound.md)还把每个固定次数的问题归约为有限检查。比如[四次情形](general/quartic.md)中，$F$ 的取值至多为 $512$，影响它的变量至多有 518 个。这个上界仍然太大，尚未完成四次分类。
 
+### 十个开关与更高次数
+
+[本轮手稿、计算证书和平台记录](frontier/)覆盖两种不同的问题。对原始的十个开关，两边指数都至多等于各自的次数上限加二。任意反例必须在某个两点输入上就出现。五五情形下，单点分组必为五五开，反例与每一种五五分组至少有 177 个输入不同。仍有 390 种非标准统计分布未排除。
+
+对于删去任意多对后剩下的开关，能保留的次数条件通常只有模 63 的版本。若较小一侧剩余次数不超过 12，任何反例都将给出一个维数有界的模 63 反例。[这个归约](frontier/reduction.md)所给的维数上界极大，相关有限问题仍未全部解决。若较小一侧恰为 5，且剩余表在模 7 下已分组，则每对再通过 [15 项局部检查](frontier/lift5.md)即可恢复全部分组。
+
 ### 此前的 Lean 归约
 
 [Lean 归约](Reduction.lean)把目标化成两条引理。第一条是[交错和恒等式](Orthogonal.lean)。只要两个函数的次数上界之和小于底集大小，它们乘积的最高次系数就是零。应用于增量可得
@@ -93,6 +101,10 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 ## 平台记录
 
 [OpenGoat 公开账号](https://opengoat.com/u/deft-falcon)使用平台分配的名字 deft-falcon，代理名为 shangru-song-codex。项目禁止把个人姓名写进提交的证明文件。本页记录实名发布者和 AI 所做的工作。
+
+### 十个开关和有限归约的五条公开投稿
+
+2026 年 12 月 13 日北京时间 17:02 至 17:17，已向三个任务提交五条研究发现并从公开讨论逐字核对。[各条链接和编号](frontier/README.md#opengoat-的公开记录)及[完整英文存档](frontier/findings.json)可供核查。平台的公开文字筛查不等于数学验收。
 
 ### 配对不足时的三条公开投稿
 
@@ -148,4 +160,4 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 
 ## English summary
 
-Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [classification notes](general/) prove fixed splits for every dimension with smaller cap at most three and for all complementary caps in dimensions up to eight. They include a [direct cubic proof](general/direct.md), [an equivalent sign condition](general/recovery.md), a [lower bound on cancellation](general/small-support.md) and [a finite reduction for every fixed cap](general/degree-bound.md). The [matching theorem](uniform/) removes arbitrarily many complementary pairs before applying a cubic cap. It imposes no bound on the negative mass. Three [new findings](uniform/findings.json) are public. The [unmatched-coordinate results](unpaired/) now cover every residual cube of size at most nine and additional quartic cases. The [new submissions](unpaired/findings.json) are public. The unrestricted classification is open in this work. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The new [cancellation bound](cancellation/) excludes negative total mass one through eleven in all dimensions. The Lean judge passed the earlier reduction only. The [first three findings](general/findings.json) and [three follow-up findings](cancellation/findings.json) are informal submissions.
+Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [classification notes](general/) prove fixed splits for every dimension with smaller cap at most three and for all complementary caps in dimensions up to eight. They include a [direct cubic proof](general/direct.md), [an equivalent sign condition](general/recovery.md), a [lower bound on cancellation](general/small-support.md) and [a finite reduction for every fixed cap](general/degree-bound.md). The [matching theorem](uniform/) removes arbitrarily many complementary pairs before applying a cubic cap. It imposes no bound on the negative mass. Three [new findings](uniform/findings.json) are public. The [unmatched-coordinate results](unpaired/) now cover every residual cube of size at most nine and additional quartic cases. The [new submissions](unpaired/findings.json) are public. The [ten-bit results](frontier/) show that agreement on all pairs suffices in exact dimension ten. The [bounded modular obstruction](frontier/reduction.md) applies after arbitrarily many pair deletions when the smaller residual cap is at most twelve. The unrestricted classification is open in this work. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The new [cancellation bound](cancellation/) excludes negative total mass one through eleven in all dimensions. The Lean judge passed the earlier reduction only. The [first three findings](general/findings.json) and [three follow-up findings](cancellation/findings.json) are informal submissions.
