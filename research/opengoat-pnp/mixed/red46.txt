@@ -1,0 +1,5 @@
+red bases 5634 columns 3659643
+after intervals 2170 bases 2005236 columns
+triangle tables 56
+pairs tested 3079488010 compatible including loops 120110
+six-column multisets 1 with a mixed anomaly 0
