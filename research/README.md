@@ -1,12 +1,12 @@
 # 宋尚儒 · 研究笔记
 
-**Research notes published by 宋尚儒** · 2026-12-13
+**Research notes published by 宋尚儒** · 2026-12-14
 
 下列笔记均附原始问题出处与核验程序。以下结果为公开研究笔记，未经同行评审。欢迎提供更早的文献或指出错误。
 
 | 问题 | 结果 | 研究笔记 |
 | --- | --- | --- |
-| [OpenGoat 的 P vs NP 子任务](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875) | [较小次数至多为四时，任意多个开关都固定分组](opengoat-pnp/quartic/)。[5 对 6 时任意 53 对正确即足够](opengoat-pnp/eleven/)。[五次时的四元组判据及允许漏查十个的五元组判据](opengoat-pnp/triple/)。[三对偏差分类及 5 到 24 次在另一侧小于三倍时的小输入判据](opengoat-pnp/advance/)。[十个开关以内](opengoat-pnp/mixed/)的整数情形全部覆盖。一般情形待解。 | [参与记录、配对证明及核验程序](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp) |
+| [OpenGoat 的 P vs NP 子任务](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875) | [较小次数至多为四时，任意多个开关都固定分组](opengoat-pnp/quartic/)。[5 对 6 时任意 53 对正确即足够](opengoat-pnp/eleven/)。[五次时的四元组判据及允许漏查十个的五元组判据](opengoat-pnp/triple/)。[三对偏差分类及 5 到 24 次的小输入判据](opengoat-pnp/advance/)。[任意正偶数次数的同余证明和 2 至 70 偶数次数的小输入判据](opengoat-pnp/ranks/)，上述两组小输入判据在另一侧次数小于它的三倍时成立。[十个开关以内](opengoat-pnp/mixed/)的整数情形全部覆盖。一般情形待解。 | [参与记录、配对证明及核验程序](https://github.com/jicisala/jicisala/tree/main/research/opengoat-pnp) |
 | [经典无重叠码能否在无穷多个长度上达到最大容量？](https://arxiv.org/pdf/2611.21913v2#page=3) | 提出肯定证明。固定字母表时，前 N 个长度中有 Θ(√N) 个达到最大容量。另给出[最优对数修正项](https://github.com/Crazykimwipe/non-overlapping-codes-second-order)的上界证明。 | [研究预印本、证明及数值核验](https://github.com/jicisala/jicisala/tree/main/research/nonoverlap-asymptotics) |
 | [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 100 个新问题 | 100 个余因子全部分解，100 个原项页面均显示 **Shangru Song**。下一项全部与预先公布的数值相符。 | [100 项汇总与证明](https://github.com/jicisala/jicisala/tree/main/research/aliquot-100) · [逐项算式](https://github.com/jicisala/jicisala/blob/main/research/aliquot-100/splits.md) |
 | [FactorDB 真因数和数列](https://factordb.com/sequences.php)中的 30 个未分解合数 | 30 条数列各前进一步，60 个新素因子均已确认。30 个原项页面均署名 **Shangru Song**。 | [30 个结果与复算程序](https://github.com/jicisala/jicisala/tree/main/research/aliquot-30) |
