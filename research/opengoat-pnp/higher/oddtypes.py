@@ -10,6 +10,8 @@ expected = {
     15: {3: [3], 6: [6], 9: [6, 7, 8, 9], 12: [6, 7, 8, 9, 12],
          15: [6, 7, 8, 9, 12, 15]},
     17: {5: [5], 11: list(range(5, 12)), 17: [5, 6, 7, 8, 9, 10, 13, 16, 17]},
+    19: {1: [0, 1], 7: [5, 6, 7], 13: list(range(5, 14)),
+         19: list(range(5, 15)) + [17, 18, 19]},
 }
 
 
@@ -53,3 +55,7 @@ print("cap 15 incidence tests verified")
 if {u for u, v in pairs(8, 17)} != {0, 7}:
     raise ValueError("cap 17 incidence test")
 print("cap 17 incidence test verified")
+for i, counts in ((5, {5}), (8, {7, 9})):
+    if {u for u, v in pairs(i+1, 19) if u} != counts:
+        raise ValueError("cap 19 incidence test")
+print("cap 19 incidence tests verified")

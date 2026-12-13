@@ -26,7 +26,7 @@ def values(k,x,y):
 def system(p,mode,d=0,return_states=False):
     marked = mode in ('single','edges','degree','active','hot11')
     allnine = mode in ('edges','degree','active','hot11')
-    H = 10 if marked or mode == 'ten' else 9
+    H = 11 if mode == 'eleven' else (10 if marked or mode == 'ten' else 9)
     if mode == 'hot11':
         P,C = (1,d,10-d),(1,1,1)
     elif mode == 'pair':
@@ -50,6 +50,8 @@ def system(p,mode,d=0,return_states=False):
             if k <= 1 and x != i:
                 continue
             for y in range(min(11-k,H)+1):
+                if mode == 'eleven' and k == 0 and y != 11:
+                    continue
                 if (x+y)%2 == 0:
                     continue
                 if k <= 2 and pred(k,x,y) != (i if k==2 else 0):
@@ -134,6 +136,8 @@ def system(p,mode,d=0,return_states=False):
 
 
 def cases():
+    for p in (2,5,8):
+        yield (p,'eleven',0),0
     for p in (2,5,8,11):
         yield (p,'ten',0),2
         yield (p,'single',0),0 if p<=5 else 1

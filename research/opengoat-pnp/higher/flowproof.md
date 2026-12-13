@@ -17,6 +17,18 @@ There is no other assumption on the pairs. Then one of the following holds.
 
 In particular the height is at most eight whenever $p=2$ or $5$.
 
+## The full input
+
+For $p=2,5,8$ the hypothesis $h(X)=5$ above is automatic. Reflection gives $h(X)=5$ or $11$. For the latter possibility form the two blocks of sizes $p,11-p$ and use the population system below. In mode `eleven` allow height eleven and impose $y=11$ at the empty set in place of $y=5$. No other large-input value is fixed. With zero objective, the three integer numerators from the bound at the end of this note are respectively
+
+~~~text
+-2206261334189916
+-835079455845773
+-102381952568621
+~~~
+
+Each is strictly negative, giving a contradiction. For $p=11$ the [all-red reduction](allred56.md) already forces $h(X)=5$, and the [final exclusion](score.md) together with this note rules out that entire case. Consequently the only possible singleton counts are two, five and eight, and the stated height restriction needs no extra hypothesis.
+
 ## Incidence inequalities
 
 Use the reflection and adjacency laws for cap five. For a state
