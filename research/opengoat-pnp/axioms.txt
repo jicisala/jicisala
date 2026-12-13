@@ -1,0 +1,8 @@
+'orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OG.Split.S20723434d9854fd52a55f264d977a5d3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'overhead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'idx' depends on axioms: [propext, Quot.sound]
+'balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'padding' depends on axioms: [propext, Classical.choice, Quot.sound]
