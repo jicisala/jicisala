@@ -6,7 +6,9 @@ OpenAI Codex developed and checked the argument. This research note has not been
 
 We continue the [five-red calculation](parity.md) with exactly two incorrect pairs. The case of one pair of each color is [impossible](bicolor.md). Here a state means $(h(S),h(S^c))$.
 
-**Theorem.** The only possibilities still open after the following tests are
+**Subsequent steps.** The [red case](blueface.md) and [blue case](bluepair.md) are excluded in the follow-up notes.
+
+**Theorem.** The only possibilities left by the following tests are
 
 * two disjoint red pairs, each in state $(0,1)$, or
 * two blue pairs of states $(2,1)$ and $(2,7)$, with exactly one monochromatic triple of state $(3,8)$. That triple is blue and contains the $(2,7)$ pair.
