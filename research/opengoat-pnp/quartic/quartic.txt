@@ -1,0 +1,20 @@
+case good
+bases 3315 columns 291887
+after initial filters 1904 bases 273864 columns
+triangle tables 161
+pairs tested 45422643 compatible including loops 283919
+live columns 0 unresolved 0
+case even
+bases 61683 columns 12745717
+after initial filters 30753 bases 12131556 columns
+after replacement 23975 bases 5241473 columns
+triangle tables 343
+pairs tested 1239453947 compatible including loops 5862975
+live columns 0 unresolved 0
+case four
+bases 43321 columns 6436093
+after initial filters 20799 bases 6095064 columns
+triangle tables 176
+pairs tested 7413568684 compatible including loops 12613585
+bases with surviving anomalies 1 anomalies 12 nonzero columns 12
+live columns 149 unresolved 0

@@ -1,0 +1,5 @@
+bases 43321 columns 547837
+nonempty 20220 bases 547837 columns
+triangle tables 175
+pairs tested 33546999 compatible including loops 24
+three-column multisets 0
