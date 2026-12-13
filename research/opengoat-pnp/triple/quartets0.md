@@ -83,7 +83,9 @@ This proves $p=5$.
 
 ## The one-red faces
 
-Assume $b\ge14$ from now on. Put
+The next two identities, through (2), use only $p=5$, the absence
+of active pairs and four-sets, and $b\equiv2\pmod3$ under our degree
+assumptions. In particular they also hold at $b=8,11$. Put
 $\alpha=\chi_A e$, the indicator of activity, and
 $H=\chi_A E_3$. Let $a,c$ denote the counts of active red
 and active blue deletions. From (1), now with
@@ -101,7 +103,7 @@ $$
  d-r=(5-2r)\alpha+(1-2\alpha)\eta_k H\pmod3.           \tag{2}
 $$
 
-Work over $\mathbf F_7$ with
+For the rest of this note assume $b\ge14$. Work over $\mathbf F_7$ with
 $$
  D_R(Y)=F^c(S)-2^{5-2r}F(S)
        =(2^{5-2d}-2^{5-2r})F(S).

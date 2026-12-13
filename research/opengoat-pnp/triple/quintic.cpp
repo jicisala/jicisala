@@ -141,7 +141,7 @@ void extend(int n, int index) {
     }
 }
 
-int main() {
+set<Row> weighted_triples(int end_n) {
     for (int y = 0; y < N; ++y) for (int t = 0; t <= y; ++t)
         if ((t & y) == t) {
             if (size_of(t) == 2) pairs[y].push_back(t);
@@ -150,7 +150,7 @@ int main() {
         }
     set<Row> parents{{1}};
     cout << "vertices passed stored covered closed\n";
-    for (int n = 4; n <= limit; ++n) {
+    for (int n = 4; n <= end_n; ++n) {
         last = 1 << (n - 1);
         for (int y = 0; y < last; ++y) tests[y].clear();
         for (int y = 0; y < last; ++y) if (size_of(y) >= 3)
@@ -172,4 +172,11 @@ int main() {
              << full << ' ' << closed << '\n';
         parents.swap(children);
     }
+    return parents;
 }
+
+#ifndef QUINTIC_LIBRARY
+int main() {
+    weighted_triples(limit);
+}
+#endif
