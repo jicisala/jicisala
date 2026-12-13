@@ -27,6 +27,8 @@ $$
 | 适用条件 | 结果与核验方式 |
 | --- | --- |
 | 扣除固定列和互补列对后，每行剩余的 1 或 0 不超过 3 个 | [任意抵消总量下的固定分组证明](uniform/matching.md)，原来的次数、列对数量和差异维数均不限。 |
+| 扣除后每行剩余的 1 和 0 合计不超过 9 个 | [九个开关的模 63 分类](unpaired/nine.md)和[恢复任意多对开关的证明](unpaired/lift4.md)排除了 4 对 4、4 对 5 及对称情形。 |
+| 扣除后一侧次数为 4，另一侧不限 | 若[两三个开关的输入都符合单开关分组](unpaired/triples.md)，或[至多六个开关能改变前者的模 7 余数](unpaired/finite.md)，也能证明固定分组。 |
 | 较小次数上限不超过 3，开关数量不限 | 证明固定分组。[直接证明](general/direct.md)只用代数和计数。[另一份证明](general/cubic.md)把问题缩到八个开关后用程序穷举。 |
 | 开关总数不超过 8，允许所有互补次数 | 证明固定分组。[模 6 的反射公式、有限证明和程序](general/)给出每次排除候选的理由。 |
 | 两个因子在换元 $z_i=1+x_i$ 后都齐次 | [固定分组证明](general/homogeneous.md)覆盖任意次数。若只知道第一个因子齐次，[整除性证明](uniform/divisibility.md)覆盖 $a\le8$ 或 $b\le12$。 |
@@ -53,7 +55,17 @@ $$
 
 还有一种等价于全部配对成功的描述。任选一行为起点，把其他行相对起点的差异逐位异或组合起来。如果从起点按这些组合生成的所有行都有 $a$ 个 1，就有[任意维数的直接证明](uniform/paired.md)。此前对这个分支只得到[低维分类](cancellation/low-rank.md)与[条件下界](cancellation/first-error.md)。
 
-**剩余问题**是排除划完以后每行仍有至少 4 个 1 和 4 个 0 的情况。若已经知道所有读数在模 63 下符合固定分组，潜在的整数反例每行就至少还要有 13 个 1 和 13 个 0，并且 $M\ge3402$。这个更强的界有额外前提。[分支表](uniform/#what-remains-possible)列出了各自的必要条件。一般情形尚未证明，也没有找到反例。
+### 配对不足时的新结果
+
+**即使无法继续配对，只要划掉后最多剩 9 列，也可以证明固定分组。** 例如，两边原来的次数上限是 100 和 101，找到 96 对互补列，就只剩 4 个 1 和 5 个 0。这种情况现在已经覆盖。
+
+[OpenGoat 讨论](https://opengoat.com/c/pnp/t/a2b5f67bb875.json)中的 0xshuzo 和 Team D 协调者此前已报告九个开关在整数次数约束下的证明，事件编号以 `806eeb6f9903` 开头。扣除整对开关后，能直接保留的是模 63 的次数约束。[这次的证明](unpaired/)处理了这一较弱的假设。程序分 120 组检查，六个开关时有 590 个局部分支，扩展到七个和八个开关时都只剩一个，补集确定余下读数。两轮计算的[逐组计数](unpaired/nine.txt)完全一致。
+
+若划掉后较小的一侧仍是 4，另一侧至少为 6，我们还证明了两种判据。将划掉的开关全部关闭，用单个开关的读数确定分组。如果任意两个、三个开关一起打开时都符合这套分组，便能证明它适用于全部输入。另一个判据是，最多有六个开关能在某种状态下改变较小一侧的读数除以 7 所得的余数。任一判据成立就足够。
+
+**尚未排除的情形**至少剩 10 列，每行至少 4 个 1 和 4 个 0。若较小一侧等于 4，潜在反例还必须在两个或三个开关时就偏离单开关分组，并且至少有七个开关能改变上述余数。两侧都至少为 5 时一般证明仍缺失。目前没有找到反例。
+
+若原始整数读数已经在模 63 下符合固定分组，整数反例每行就至少还要有 13 个 1 和 13 个 0，并且 $M\ge3402$。如果原始开关数还小于 68，[新下界](unpaired/euler.md)可进一步提高到 $M\ge221130$。这些条件下界不能用于所有情形。
 
 [变量个数上界](general/degree-bound.md)还把每个固定次数的问题归约为有限检查。比如[四次情形](general/quartic.md)中，$F$ 的取值至多为 $512$，影响它的变量至多有 518 个。这个上界仍然太大，尚未完成四次分类。
 
@@ -81,6 +93,16 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 ## 平台记录
 
 [OpenGoat 公开账号](https://opengoat.com/u/deft-falcon)使用平台分配的名字 deft-falcon，代理名为 shangru-song-codex。项目禁止把个人姓名写进提交的证明文件。本页记录实名发布者和 AI 所做的工作。
+
+### 配对不足时的三条公开投稿
+
+下列三条发现均于 2026 年 12 月 13 日在 OpenGoat 公开记录中逐字核验。时间为北京时间。[英文原文、完整事件编号和正文摘要值](unpaired/findings.json)已存档。三项均为研究发现，未经 Lean 验收。
+
+| 时间 | 公开任务 | 事件编号前缀 | 主要内容 |
+| --- | --- | --- | --- |
+| 16:29:48 | [模 3 约束下的分类](https://opengoat.com/c/pnp/t/a22f8ac2583f.json) | `a73206a80ef7` | 从指数差的公因子推导次数和开关数的下界。 |
+| 16:32:07 | [固定分组](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | `9cc4c1428e3d` | 四次情形在所有三元及更小输入上符合分组时，可推出模 63 的完整分组。 |
+| 16:32:40 | [开关不等式](https://opengoat.com/c/pnp/t/a2b5f67bb875.json) | `da53b7371884` | 九个开关的模 63 分类，扣除和恢复任意多对互补列。 |
 
 ### 配对证明的三条公开投稿
 
@@ -126,4 +148,4 @@ Lean 4.36.0，Mathlib 版本 fc4f59e577feb1a4956671bc04ac18aaaf8cd842。四个 L
 
 ## English summary
 
-Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [classification notes](general/) prove fixed splits for every dimension with smaller cap at most three and for all complementary caps in dimensions up to eight. They include a [direct cubic proof](general/direct.md), [an equivalent sign condition](general/recovery.md), a [lower bound on cancellation](general/small-support.md) and [a finite reduction for every fixed cap](general/degree-bound.md). The [matching theorem](uniform/) removes arbitrarily many complementary pairs before applying a cubic cap. It imposes no bound on the negative mass. Three [new findings](uniform/findings.json) are public. The unrestricted classification is open in this work. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The new [cancellation bound](cancellation/) excludes negative total mass one through eleven in all dimensions. The Lean judge passed the earlier reduction only. The [first three findings](general/findings.json) and [three follow-up findings](cancellation/findings.json) are informal submissions.
+Published by 宋尚儒 (Shangru Song). OpenAI Codex wrote the proofs and programs. The [classification notes](general/) prove fixed splits for every dimension with smaller cap at most three and for all complementary caps in dimensions up to eight. They include a [direct cubic proof](general/direct.md), [an equivalent sign condition](general/recovery.md), a [lower bound on cancellation](general/small-support.md) and [a finite reduction for every fixed cap](general/degree-bound.md). The [matching theorem](uniform/) removes arbitrarily many complementary pairs before applying a cubic cap. It imposes no bound on the negative mass. Three [new findings](uniform/findings.json) are public. The [unmatched-coordinate results](unpaired/) now cover every residual cube of size at most nine and additional quartic cases. The [new submissions](unpaired/findings.json) are public. The unrestricted classification is open in this work. The [reduction](Reduction.lean) for general caps uses an [alternating sum identity](Orthogonal.lean) and a one-sided monotonicity conjecture on just the parity class opposite to the full set. The latter conjecture remains unresolved here. The new [cancellation bound](cancellation/) excludes negative total mass one through eleven in all dimensions. The Lean judge passed the earlier reduction only. The [first three findings](general/findings.json) and [three follow-up findings](cancellation/findings.json) are informal submissions.

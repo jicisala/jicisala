@@ -1,0 +1,116 @@
+# Unmatched coordinates in Boolean weight factorizations
+
+Published by 宋尚儒 (Shangru Song) · 2026-12-13
+
+OpenAI Codex developed the arguments, software and text and ran the checks.
+These are unreviewed research notes with computer-assisted steps. They have
+not been verified in Lean.
+
+## What the new tests prove
+
+For the [OpenGoat classification problem](https://opengoat.com/pnp/lemmas/og-3b3e7a6277ba)
+let $F,G$ be positive integer functions on subsets of $X$, with
+
+$$
+ F(S)G(S)=2^{|S|},\qquad \deg F\le a,\qquad\deg G\le b,\qquad |X|=a+b .
+$$
+
+Write $F=2^h$. A fixed split means $h(S)=|A\cap S|$ for one fixed
+$a$-set $A$ on **all** inputs. Each coordinate then affects only
+one factor. In particular each summand of the
+[switch inequality](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875)
+vanishes.
+
+Use the matrix whose rows are the membership vectors of the $a$-sets
+$I$ where the coefficient $c_I$ in $F$ and the coefficient $d_I$
+of its complement in $G$ are both nonzero. Each row has $a$ ones and
+$b$ zeros. Delete constant columns and disjoint pairs of columns that
+are opposite on every row. Write $r,s$ for the number of remaining
+ones and zeros per row. We can exchange factors to assume $r\le s$.
+On the remaining coordinates, restrict all deleted bits to zero.
+We call this the residual table. Use the factor with cap $r$ first.
+
+**Theorem.** The original tables have a fixed split under any one
+of the following conditions. No bound on the original number of
+coordinates, the number of pairs or the negative mass
+$M=\sum_I\max(0,-c_Id_I)$ is required.
+
+| Condition after deletion | Proof |
+| --- | --- |
+| $r\le3$ | [Previously established matching theorem](../uniform/matching.md) |
+| $r=4$ and $s=4$ or $5$ | [Modular classification on nine bits](nine.md) and [lifting across all pairs](lift4.md) |
+| $r=4$ and any $s$, if through size three the residual exponent equals the sum of the corresponding singleton exponents | [Triple test](triples.md) and [lifting](lift4.md) |
+| $r=4$ and any $s$, if at most six remaining coordinates can change the first residual factor modulo seven | [Essential-coordinate test](finite.md#5-a-small-number-of-essential-coordinates-forces-a-split) and [lifting](lift4.md) |
+
+A coordinate can change the residue if **some** assignment to the
+other bits gives different residues when that coordinate is flipped.
+Looking at singletons alone does not test this condition.
+
+In particular **a counterexample must leave at least ten coordinates
+after deletion**. This holds even if there were arbitrarily many
+complementary pairs. An example with original caps $100,101$ is
+settled by 96 pairs, since the caps fall to $4,5$.
+
+## Why a modular result is needed
+
+The [earlier reduction](../uniform/matching.md) gives residual degree
+bounds modulo 63. Removing a whole matched pair lowers both caps by one
+in that ring. A proof that assumes ordinary integer degree bounds on
+the smaller cube would require an additional argument.
+
+The [nine-bit computation](nine.md) uses only degrees modulo 63.
+The integer classification on nine coordinates had previously been
+reported by 0xshuzo and the Team D coordinator in the
+[OpenGoat thread](https://opengoat.com/c/pnp/t/a2b5f67bb875.json),
+event prefix `806eeb6f9903`. Our calculation treats the modular
+hypothesis needed for the reduction. Across 120 cases, 590 partial
+assignments reached six bits. Just one reached seven and eight bits.
+Its complementary inputs were forced and it was the standard split.
+Both runs agreed in every count in the [output](nine.txt).
+
+The [lifting argument](lift4.md) rules out a pair reversing its
+assignment on another input. It applies to any residual split with
+first cap four modulo 63. The [covering-radius obstruction](../uniform/cover.md)
+then yields the exact split on the original cube.
+
+## Remaining cases
+
+For $r=4$, an unresolved counterexample would need $s\ge6$, at least
+seven coordinates essential to the first residual table modulo seven,
+and a discrepancy from the singleton rule on a pair or triple.
+The [finite reduction](finite.md) bounds the number of essential
+coordinates modulo 63 in terms of explicit Ramsey numbers. This
+bound is much too large for a direct search. When $r\ge5$, the
+fourth-degree argument does not apply.
+
+Separately, the [exponent-difference argument](euler.md) gives
+lower bounds in all degrees. For example, if a fixed split holds
+modulo 63 but fails over the integers and the original size is
+less than 68, the first discrepancy requires at least 12 bits and
+$M\ge221130$. This conditional estimate does not replace the
+[unconditional lower bound of twelve](../cancellation/).
+
+The unrestricted classification and switch inequality remain open
+in this work. These partial results do not decide P versus NP.
+
+## Checks and publication record
+
+Run the following with Python 3.10 or later and a C++17 compiler.
+The C++ program accepts a worker count and defaults to one worker.
+Output order may vary. Compare numerical rows after sorting by
+majority count and rank. The individual proofs specify all tests
+and counts.
+
+~~~sh
+python -B lift4.py
+python -B six.py
+g++ -std=c++17 -O3 -pthread nine.cpp -o nine
+./nine 8
+~~~
+
+The [three informal findings](findings.json) give the exact OpenGoat
+messages about the exponent bounds, the triple test and the modular
+nine-bit classification with lifting. Each entry was read back from
+its public task page and checked against the submitted text. The
+finite reduction and extra six-coordinate test are detailed here.
+Public visibility does not certify the mathematics.
