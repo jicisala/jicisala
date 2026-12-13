@@ -10,6 +10,8 @@ Use the [quintet hypotheses](quintets.md), including $|A|=5$, and assume $b\equi
 
 The case $b=5$ is already covered by the [ten-coordinate classification](../mixed/). Take $b\ge8$ below.
 
+**Follow-up.** The [all-blue exclusion](blue4.md) and [single-red exclusion](oneblue.md) settle every case above eight. For [eight blues](eightblue.md), only the all-blue four-sets still need checking in addition to quintets.
+
 ## The pair graph
 
 Put $m=b-5$ and $e=(-1)^h-\chi_A$ as in [the preceding proof](quintets.md). Its coefficient identity for triples gives $e(T)=0$ because $\binom m2-2\equiv1\bmod3$ and $m\equiv0$. Its pair identity gives $e(P)=0$ unless $9\mid m$, by comparing the coefficient of $z^3$ in $(1+z)^m=(1+z^3)^{m/3}$ over the field of three elements. In the exceptional case $b\ge14$.
