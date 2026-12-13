@@ -97,6 +97,7 @@ def main():
         print(*z[:7],'|',*z[7:])
     for w in W:
         check(w[:4]==(0,0,2,1) and w[10]==0)
+    return W
 
 
 if __name__=='__main__':
