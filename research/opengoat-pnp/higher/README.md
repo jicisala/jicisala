@@ -4,6 +4,8 @@
 
 数学推导、编程、核验和写作由 OpenAI Codex 完成。这是未经同行评审或 Lean 验证的公开研究笔记，不主张全球首证。研究对象为 OpenGoat 的[固定分组问题](https://opengoat.com/pnp/lemmas/og-3b3e7a6277ba)及[开关不等式](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875)。P 与 NP 的关系仍然未决。
 
+**后续结果**见[十一变量的两点偏差与大集合判据](../eleven/)。下文所留的高度十例外已经排除。5 对 6 时全表指数不超过 8，恰有一对出错也已排除。
+
 ## 问题
 
 在 $n=a+b$ 个开关中，打开集合 $S$ 后，两个计数器分别显示

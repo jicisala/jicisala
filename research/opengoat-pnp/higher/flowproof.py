@@ -27,7 +27,10 @@ def system(p,mode,d=0,return_states=False):
     marked = mode in ('single','edges','degree','active','hot11')
     allnine = mode in ('edges','degree','active','hot11')
     H = 11 if mode == 'eleven' else (10 if marked or mode == 'ten' else 9)
-    if mode == 'hot11':
+    if mode == 'custom':
+        P,C,H = d
+        require(sum(P)==11 and len(P)==len(C) and sum(a*b for a,b in zip(P,C))==p)
+    elif mode == 'hot11':
         P,C = (1,d,10-d),(1,1,1)
     elif mode == 'pair':
         P,C = (d,2-d,p-d,9-p+d),(1,0,1,0)
