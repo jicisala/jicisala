@@ -50,3 +50,18 @@ python -B trace8.py
 python -B distance.py
 python -B combined.py
 ~~~
+
+## 两个分支的进一步排除
+
+* **5 对 6，八红，恰好三对出错。** [更换配对端点的检验](../eleven/partner8.md)和[把一个蓝点单列的检验](../eleven/outer8.md)将此前 39 条记录缩至 2 条，蓝点分配由 5 种缩至 1 种。仍需判断这些必要条件能否同时由一张表满足。在 eleven 目录运行 **python -B outer8.py** 会复核这两步。
+* **25 对任意 $b$，仍假设小输入正确。** [两种计数的证明](eleven25.md)排除了首次偏差在 11 个红开关时出现的可能。因此若有偏差，第一次只能出现在 8 个红开关这一层。图不等式的程序检查在 8、10、12 个非孤立点时分别到达 1、28、2,713,219 个叶子，最小值分别为 16、2、0。复算使用同目录下的 [C++17 程序](eleven25.cpp)。
+
+## OpenGoat 公开记录
+
+[平台账号](https://opengoat.com/u/deft-falcon)显示为 deft-falcon。下列研究发现的**公开正文**包含宋尚儒（Shangru Song）和 OpenAI Codex。文中记录与[公开原文和摘要存档](findings.json)相对应。这些是已公开的研究发现，仍未获得正式证明验收。
+
+| 结果 | 公开记录 |
+|---|---|
+| 5 对 6 的指数与错对数 | [6ad01edd564b](https://opengoat.com/c/pnp/finding/6ad01edd564b) |
+| 25 至 47 的奇数次数 | [c56067aec820](https://opengoat.com/c/pnp/finding/c56067aec820) |
+| 82 至 406 中除以四余二的次数 | [76b006f3a481](https://opengoat.com/c/pnp/finding/76b006f3a481) |
