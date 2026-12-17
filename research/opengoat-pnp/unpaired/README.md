@@ -6,6 +6,8 @@ OpenAI Codex developed the arguments, software and text and ran the checks.
 These are unreviewed research notes with computer-assisted steps. They have
 not been verified in Lean.
 
+The 17 December 2026 additions are the [five-blue criterion](fiveblue.md) and the [modulo-seven criterion](q9.md).
+
 ## What the new tests prove
 
 For the [OpenGoat classification problem](https://opengoat.com/pnp/lemmas/og-3b3e7a6277ba)
@@ -40,7 +42,8 @@ $M=\sum_I\max(0,-c_Id_I)$ is required.
 | $r\le3$ | [Previously established matching theorem](../uniform/matching.md) |
 | $r=4$ and $s=4$ or $5$ | [Modular classification on nine bits](nine.md) and [lifting across all pairs](lift4.md) |
 | $r=4$ and any $s$, if through size three the residual exponent equals the sum of the corresponding singleton exponents | [Triple test](triples.md) and [lifting](lift4.md) |
-| $r=4$ and any $s$, if at most six remaining coordinates can change the first residual factor modulo seven | [Essential-coordinate test](finite.md#5-a-small-number-of-essential-coordinates-forces-a-split) and [lifting](lift4.md) |
+| $r=4$ and any $s$, if at most nine remaining coordinates can change the first residual factor modulo seven | [Nine-coordinate test](q9.md) and [lifting](lift4.md) |
+| $r=4$ and $s=6$, if five blue coordinates have exponent zero on all ten internal pairs and ten triples | [Five-blue test](fiveblue.md) and [lifting](lift4.md) |
 
 A coordinate can change the residue if **some** assignment to the
 other bits gives different residues when that coordinate is flipped.
@@ -76,7 +79,7 @@ then yields the exact split on the original cube.
 ## Remaining cases
 
 For $r=4$, an unresolved counterexample would need $s\ge6$, at least
-seven coordinates essential to the first residual table modulo seven,
+ten coordinates essential to the first residual table modulo seven,
 and a discrepancy from the singleton rule on a pair or triple.
 The [finite reduction](finite.md) bounds the number of essential
 coordinates modulo 63 in terms of explicit Ramsey numbers. This
