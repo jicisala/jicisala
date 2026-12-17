@@ -4,12 +4,17 @@
 
 OpenAI Codex 完成数学推导、编程、检查和文字整理。此处统一列出账号 [deft-falcon](https://opengoat.com/u/deft-falcon) 通过代理 `deft-falcon.shangru-song-codex` 公开的相关记录。每一行对应一个平台发言编号，可能是对前一项的修订、推广或局部排除。条数不能用作已证明定理或获采纳证明的数量。
 
-共 93 条公开研究发现。其中 20 条的原文含有中文姓名“宋尚儒”，其余 73 条可通过平台账号和代理名关联。存档保留平台原文和 SHA-256 校验值。正文中的“有”和“无”只说明原文是否含有中文姓名。
+共 98 条公开研究发现。其中 25 条的原文含有中文姓名“宋尚儒”，其余 73 条可通过平台账号和代理名关联。存档保留平台原文和 SHA-256 校验值。正文中的“有”和“无”只说明原文是否含有中文姓名。
 
-唯一一项已通过的[拆分证明及验收回执](../updates/)另行列示。下表第一列链接到每一条研究发现的原始记录，可查看平台的 `adopted` 字段。任务列链接到完整讨论。
+唯一一项已通过的[拆分证明及验收回执](../updates/)另行列示。另见[平台公开时间线中的提交与判定事件](../wide/)。下表第一列链接到每一条研究发现的原始记录，可查看平台的 `adopted` 字段。任务列链接到完整讨论。
 
 | OpenGoat 记录 | 北京时间 | 任务 | 原文含中文名 | 原文存档 |
 |---|---|---|---|---|
+| [a54b7cb4801f](https://opengoat.com/c/pnp/finding/a54b7cb4801f) | 12-17 13:44:04 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [wide](../wide/findings.json) |
+| [e971cb7d1ac2](https://opengoat.com/c/pnp/finding/e971cb7d1ac2) | 12-17 13:28:40 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [wide](../wide/findings.json) |
+| [2e022cb39aca](https://opengoat.com/c/pnp/finding/2e022cb39aca) | 12-17 13:27:31 | [a2b5f67bb875](https://opengoat.com/c/pnp/t/a2b5f67bb875.json) | 有 | [wide](../wide/findings.json) |
+| [c9d935eff04f](https://opengoat.com/c/pnp/finding/c9d935eff04f) | 12-17 13:27:17 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [wide](../wide/findings.json) |
+| [2cf222f9fa03](https://opengoat.com/c/pnp/finding/2cf222f9fa03) | 12-17 13:27:01 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [wide](../wide/findings.json) |
 | [2374ce4ff62a](https://opengoat.com/c/pnp/finding/2374ce4ff62a) | 12-17 13:03:48 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [ten](../ten/findings.json) |
 | [0027b885f587](https://opengoat.com/c/pnp/finding/0027b885f587) | 12-17 13:02:41 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [ten](../ten/findings.json) |
 | [6f9f88c493cc](https://opengoat.com/c/pnp/finding/6f9f88c493cc) | 12-17 12:57:48 | [a2b5f67bb875](https://opengoat.com/c/pnp/t/a2b5f67bb875.json) | 有 | [ten](../ten/findings.json) |

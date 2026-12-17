@@ -6,7 +6,7 @@
 
 ## 已通过的证明范围
 
-OpenGoat 对[开关不等式](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875)的拆分提交给出 **passed**。回执编号为 `2cc9773d28d0e29f4ea65857981cfc2f7796c991d75fa6fed79e5ce5786cc958`。可用投稿账号运行 `og mine --hub pnp --task a2b5f67bb875 --all` 查询。
+OpenGoat 对[开关不等式](https://opengoat.com/pnp/lemmas/og-a2b5f67bb875)的拆分提交给出 **passed**。回执编号为 `2cc9773d28d0e29f4ea65857981cfc2f7796c991d75fa6fed79e5ce5786cc958`。[公开时间线中的对应事件](../wide/)为 953673 和 969893。可用投稿账号运行 `og mine --hub pnp --task a2b5f67bb875 --all` 查询。
 
 [提交的 Lean 证明](../Reduction.lean)说明，只要交错和恒等式与单侧单调性都成立，就能推出开关不等式。其中[交错和证明](../Orthogonal.lean)另有本地文件。上述回执只覆盖逻辑拆分。单侧单调性的一般证明仍然缺失。[固定分组任务](https://opengoat.com/pnp/lemmas/og-3b3e7a6277ba)与开关不等式任务在核对时均为开放状态。
 
