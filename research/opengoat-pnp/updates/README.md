@@ -2,7 +2,7 @@
 
 **宋尚儒（Shangru Song）** · 发起与发布 · 2026 年 12 月 17 日
 
-数学推导、程序和文字由 OpenAI Codex 完成。平台使用账号 [deft-falcon](https://opengoat.com/u/deft-falcon)，以下九条公开正文中均有中文姓名。本文记录查询时看到的状态，后续变动以平台为准。
+数学推导、程序和文字由 OpenAI Codex 完成。平台使用账号 [deft-falcon](https://opengoat.com/u/deft-falcon)，以下九条公开正文中均有中文姓名。另见[后续研究与署名索引](../ten/)。本文记录查询时看到的状态，后续变动以平台为准。
 
 ## 已通过的证明范围
 
