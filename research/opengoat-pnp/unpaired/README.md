@@ -6,6 +6,8 @@ OpenAI Codex developed the arguments, software and text and ran the checks.
 These are unreviewed research notes with computer-assisted steps. They have
 not been verified in Lean.
 
+The [classification for residual degree four and arbitrary second degree](arbitrary.md) removes the need for any tests on the small inputs. The remaining caps must both be at least five in any counterexample. The finite steps have [C++17 source](arbitrary.cpp), [reference output](arbitrary.txt) and a [Python checker](arbitrary.py).
+
 The [complete classification for residual caps four and six](mixed7.md) uses the [one-or-four theorem](red.md) for arbitrary second cap and the [five-blue criterion](fiveblue.md). The [nine-coordinate test](q9.md) also applies in larger dimensions.
 
 The [35-input criterion](onecolor.md) at residual caps five and five applies to five reds and five blues. It checks ten blue pairs, ten blue triples and fifteen specified mixed pairs.
@@ -44,6 +46,7 @@ $M=\sum_I\max(0,-c_Id_I)$ is required.
 | Condition after deletion | Proof |
 | --- | --- |
 | $r\le3$ | [Previously established matching theorem](../uniform/matching.md) |
+| $r=4$ and any $s$, without additional conditions | [Modular classification for any second degree](arbitrary.md) and [lifting](lift4.md) |
 | $r=4$ and $s=4$ or $5$ | [Modular classification on nine bits](nine.md) and [lifting across all pairs](lift4.md) |
 | $r=4$ and any $s$, if through size three the residual exponent equals the sum of the corresponding singleton exponents | [Triple test](triples.md) and [lifting](lift4.md) |
 | $r=4$ and any $s$, if at most nine remaining coordinates can change the first residual factor modulo seven | [Nine-coordinate test](q9.md) and [lifting](lift4.md) |
