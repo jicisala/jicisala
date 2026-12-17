@@ -17,7 +17,7 @@ On a set of $a+b$ coordinates suppose $F(S)=2^{h(S)}$ and $G(S)=2^{|S|-h(S)}$ ha
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | $d$ |16|18|20|22|24|26|28|30|32|34|35|
 
-For example the odd result covers $a=25,b\le32$ and $a=47,b\le65$. The even result covers $a=406,b\le440$. Neither part assumes agreement on complements of small inputs. The hypothesis about small inputs themselves is essential to the proof. The [odd-rank argument](odd.md) and the even valuation exclusions below also constrain examples for larger $b$.
+The [subsequent cap-25 proof](cap25.md) removes the bound on $b$ for $a=25$. The odd result here covers $a=25,b\le32$ and $a=47,b\le65$. The even result covers $a=406,b\le440$. Neither part assumes agreement on complements of small inputs. The hypothesis about small inputs themselves is essential to the proof. The [odd-rank argument](odd.md) and the even valuation exclusions below also constrain examples for larger $b$.
 
 ## Polynomial identities on one row
 

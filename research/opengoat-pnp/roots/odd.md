@@ -12,7 +12,7 @@ $$
 $$
 At this red rank $2^{h(S)-i}$ is a power of eight, allowing negative exponents. The [three-zero argument](zeros.md) rules out both possibilities when $b<a+(a-9)/2$.
 
-At $a=25$ the [incidence obstruction](eleven25.md) additionally rules out $i=11$, so only $i=8$ can remain for arbitrary $b$.
+At $a=25$ the [incidence obstruction](eleven25.md) additionally rules out $i=11$, and the [cubic argument](cap25.md) rules out $i=8$ as well, for arbitrary $b$.
 
 ## The number of reds
 

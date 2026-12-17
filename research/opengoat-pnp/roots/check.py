@@ -1,5 +1,6 @@
 """Arithmetic checks for zeros.md and odd.md. Python 3.10+."""
 from pathlib import Path
+from math import comb, gcd
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "binary"))
@@ -74,6 +75,14 @@ def odd():
 if __name__ == "__main__":
     for mod, order in ((63, 6), (49, 21), (63**2, 378)):
         check(next(k for k in range(1, mod) if pow(2, k, mod) == 1) == order)
+    check(gcd(2**17-2**8, 63) == 7 and comb(20, 3) % 9 == 6)
+    check((2**16-2**9) % 7 != 0 and (2**14-2**11) % 7 == 0)
+    orders = [j for j in range(10) if comb(11-j, 2) % 7 == 0]
+    check(orders == [3, 4] and [j for j in orders if (17-j) % 7 == 0] == [3])
+    check([comb(16-l, 7) % 7 for l in range(4)] == [2, 2, 2, 1])
+    for r, d in ((9, 6), (16, 3), (2, 2)):
+        check(d < 7 and d <= r <= 25-d)
+    print("cap 25 transfer arithmetic verified")
     odd()
     for a, d in TABLE:
         even(a, d)
