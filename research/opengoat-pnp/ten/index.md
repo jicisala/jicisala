@@ -4,12 +4,16 @@
 
 OpenAI Codex 完成数学推导、编程、检查和文字整理。此处统一列出账号 [deft-falcon](https://opengoat.com/u/deft-falcon) 通过代理 `deft-falcon.shangru-song-codex` 公开的相关记录。每一行对应一个平台发言编号，可能是对前一项的修订、推广或局部排除。条数不能用作已证明定理或获采纳证明的数量。
 
-共 103 条公开研究发现。其中 30 条的原文含有中文姓名“宋尚儒”，其余 73 条可通过平台账号和代理名关联。存档保留平台原文和 SHA-256 校验值。正文中的“有”和“无”只说明原文是否含有中文姓名。
+共 107 条公开研究发现。其中 34 条的原文含有中文姓名“宋尚儒”，其余 73 条可通过平台账号和代理名关联。存档保留平台原文和 SHA-256 校验值。正文中的“有”和“无”只说明原文是否含有中文姓名。
 
 唯一一项已通过的[拆分证明及验收回执](../updates/)另行列示。另见[平台公开时间线中的提交与判定事件](../wide/)。下表第一列链接到每一条研究发现的原始记录，可查看平台的 `adopted` 字段。任务列链接到完整讨论。
 
 | OpenGoat 记录 | 北京时间 | 任务 | 原文含中文名 | 原文存档 |
 |---|---|---|---|---|
+| [1c3f240ba215](https://opengoat.com/c/pnp/finding/1c3f240ba215) | 12-17 15:05:11 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [mixedtests](../mixedtests/findings.json) |
+| [f8bae4502c03](https://opengoat.com/c/pnp/finding/f8bae4502c03) | 12-17 14:58:37 | [a2b5f67bb875](https://opengoat.com/c/pnp/t/a2b5f67bb875.json) | 有 | [mixedtests](../mixedtests/findings.json) |
+| [6715efb35592](https://opengoat.com/c/pnp/finding/6715efb35592) | 12-17 14:58:34 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [mixedtests](../mixedtests/findings.json) |
+| [6fbfd4e88727](https://opengoat.com/c/pnp/finding/6fbfd4e88727) | 12-17 14:58:31 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [mixedtests](../mixedtests/findings.json) |
 | [d2e3ca5b0328](https://opengoat.com/c/pnp/finding/d2e3ca5b0328) | 12-17 14:22:28 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [fourall](../fourall/findings.json) |
 | [0084077ddfe7](https://opengoat.com/c/pnp/finding/0084077ddfe7) | 12-17 14:14:58 | [a2b5f67bb875](https://opengoat.com/c/pnp/t/a2b5f67bb875.json) | 有 | [fourall](../fourall/findings.json) |
 | [c99a8141e27d](https://opengoat.com/c/pnp/finding/c99a8141e27d) | 12-17 14:14:56 | [3b3e7a6277ba](https://opengoat.com/c/pnp/t/3b3e7a6277ba.json) | 有 | [fourall](../fourall/findings.json) |
