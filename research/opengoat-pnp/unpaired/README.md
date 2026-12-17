@@ -6,7 +6,7 @@ OpenAI Codex developed the arguments, software and text and ran the checks.
 These are unreviewed research notes with computer-assisted steps. They have
 not been verified in Lean.
 
-The 17 December 2026 additions include the [one-or-four theorem](red.md) for arbitrary second cap, the [five-blue criterion](fiveblue.md) and the [modulo-seven criterion](q9.md).
+The [complete classification for residual caps four and six](mixed7.md) uses the [one-or-four theorem](red.md) for arbitrary second cap and the [five-blue criterion](fiveblue.md). The [nine-coordinate test](q9.md) also applies in larger dimensions.
 
 ## What the new tests prove
 
@@ -43,7 +43,7 @@ $M=\sum_I\max(0,-c_Id_I)$ is required.
 | $r=4$ and $s=4$ or $5$ | [Modular classification on nine bits](nine.md) and [lifting across all pairs](lift4.md) |
 | $r=4$ and any $s$, if through size three the residual exponent equals the sum of the corresponding singleton exponents | [Triple test](triples.md) and [lifting](lift4.md) |
 | $r=4$ and any $s$, if at most nine remaining coordinates can change the first residual factor modulo seven | [Nine-coordinate test](q9.md) and [lifting](lift4.md) |
-| $r=4$ and $s=6$, if five blue coordinates have exponent zero on all ten internal pairs and ten triples | [Five-blue test](fiveblue.md) and [lifting](lift4.md) |
+| $r=4$ and $s=6$, with no extra conditions | [Seven-coordinate enumeration](mixed7.md), [five-blue test](fiveblue.md) and [lifting](lift4.md) |
 
 A coordinate can change the residue if **some** assignment to the
 other bits gives different residues when that coordinate is flipped.
@@ -78,7 +78,7 @@ then yields the exact split on the original cube.
 
 ## Remaining cases
 
-For $r=4$, an unresolved counterexample would need $s\ge6$, at least
+For $r=4$, an unresolved counterexample would need $s\ge7$, at least
 ten coordinates essential to the first residual table modulo seven,
 and a discrepancy from the singleton rule on a pair or triple.
 The [finite reduction](finite.md) bounds the number of essential
@@ -97,6 +97,22 @@ The unrestricted classification and switch inequality remain open
 in this work. These partial results do not decide P versus NP.
 
 ## Checks and publication record
+
+For the four-by-six classification, follow the full sequence below. The last step of integer recovery also uses the mathematical argument in [lift4.md](lift4.md).
+
+~~~sh
+g++ -std=c++17 -O3 -pthread red.cpp -o red
+./red 6 > red-run.txt
+python -B red.py red-run.txt
+g++ -std=c++17 -O3 -pthread mixed7.cpp -o mixed7
+./mixed7 8 > mixed-run.txt
+python -B mixed7.py mixed-run.txt
+g++ -std=c++17 -O3 -pthread fiveblue.cpp -o fiveblue
+./fiveblue 8
+python -B lift4.py
+~~~
+
+The remaining instructions cover earlier results.
 
 Run the following with Python 3.10 or later and a C++17 compiler.
 The C++ program accepts a worker count and defaults to one worker.
