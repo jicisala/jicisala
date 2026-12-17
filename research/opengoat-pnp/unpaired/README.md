@@ -10,6 +10,8 @@ The [classification for residual degree four and arbitrary second degree](arbitr
 
 The [complete classification for residual caps four and six](mixed7.md) uses the [one-or-four theorem](red.md) for arbitrary second cap and the [five-blue criterion](fiveblue.md). The [nine-coordinate test](q9.md) also applies in larger dimensions.
 
+With correct triple parity at residual caps five and five, [23 quartet parity errors are allowed](quartet23.md) with no checks on pairs. There are [20 possible classes of odd-size signs](oddmarks.md) under the Walsh condition alone.
+
 The [35-input criterion](onecolor.md) at residual caps five and five applies to five reds and five blues. It checks ten blue pairs, ten blue triples and fifteen specified mixed pairs.
 
 At residual caps five and five the [73-input test](test73.md) reduces [parity on pairs and triples](parity23.md) to 27 pair checks and 46 triple checks once the singletons are known. With [exact agreement on triples](exact3.md) no pair tests are needed. The [sparse-error extension](sparse55.md) allows up to five triple errors in all, or up to one mixed triple error, assuming all triple parities correct. Independently [parity on triples and four-sets](parity55.md) suffices. One may instead assume [exact pairs and correct triple parity](star55.md). More generally [exact agreement through triples](through3.md) suffices whenever the first factor has at most ten essential coordinates modulo seven. With agreement through four-sets the latter argument works for caps five and any second cap.

@@ -1,0 +1,17 @@
+graphs 32534 searched 44 patterns 21 representatives 4
+quartets 22 blue 0 missing 0 16 16 16 0
+mixed 32768
+base 11382156 hits 4288
+after stars 48 24 0 0 0
+quartets 12 blue 1 missing 1 2 0 0 0
+mixed 8192
+base 15346228 hits 1126
+after stars 0 0 0 0 0
+quartets 21 blue 1 missing 4 4 0 0 7
+mixed 6291456
+base 15346228 hits 446382
+after stars 168 0 0 0 0
+quartets 16 blue 7 missing 14 1 1 1 0
+mixed 2097152
+base 2957074 hits 51892
+after stars 108 0 0 0 0
