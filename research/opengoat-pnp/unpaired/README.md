@@ -6,7 +6,7 @@ OpenAI Codex developed the arguments, software and text and ran the checks.
 These are unreviewed research notes with computer-assisted steps. They have
 not been verified in Lean.
 
-The 17 December 2026 additions are the [five-blue criterion](fiveblue.md) and the [modulo-seven criterion](q9.md).
+The 17 December 2026 additions include the [one-or-four theorem](red.md) for arbitrary second cap, the [five-blue criterion](fiveblue.md) and the [modulo-seven criterion](q9.md).
 
 ## What the new tests prove
 
