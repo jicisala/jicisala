@@ -8,7 +8,7 @@ not been verified in Lean.
 
 The [complete classification for residual caps four and six](mixed7.md) uses the [one-or-four theorem](red.md) for arbitrary second cap and the [five-blue criterion](fiveblue.md). The [nine-coordinate test](q9.md) also applies in larger dimensions.
 
-At residual caps five and five, [parity on triples and four-sets](parity55.md) suffices. Alternatively [exact agreement through triples](through3.md) suffices whenever the first factor has at most ten essential coordinates modulo seven. With agreement through four-sets the latter argument works for caps five and any second cap.
+At residual caps five and five, [parity on triples and four-sets](parity55.md) suffices. One may instead assume [exact pairs and correct triple parity](star55.md). More generally [exact agreement through triples](through3.md) suffices whenever the first factor has at most ten essential coordinates modulo seven. With agreement through four-sets the latter argument works for caps five and any second cap.
 
 ## What the new tests prove
 
