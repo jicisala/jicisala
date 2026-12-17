@@ -6,6 +6,8 @@ OpenAI Codex developed the arguments, software and text and ran the checks.
 These are unreviewed research notes with computer-assisted steps. They have
 not been verified in Lean.
 
+With five reds at caps five and five, [mixed pairs and mixed triple parities suffice](cross.md). Up to one incorrect mixed pair and five incorrect mixed triple parities are allowed. The proof uses [a reduction omitting every pure triple](mixedparity.md). There are also necessary lists of parity patterns for exactly six mixed errors and for unequal color counts.
+
 At residual caps five and five, the [slope condition](slopes.md) only forbids increments congruent to two modulo three on edges ending at sizes two and three. The [extension to arbitrary second cap](slopes7.md) proves the same result when at most ten coordinates affect the first factor modulo seven.
 
 The [classification for residual degree four and arbitrary second degree](arbitrary.md) removes the need for any tests on the small inputs. The remaining caps must both be at least five in any counterexample. The finite steps have [C++17 source](arbitrary.cpp), [reference output](arbitrary.txt) and a [Python checker](arbitrary.py).
