@@ -71,3 +71,6 @@ python -B combined.py
 | 5 对 6 的指数与错对数 | [6ad01edd564b](https://opengoat.com/c/pnp/finding/6ad01edd564b) |
 | 25 至 47 的奇数次数 | [c56067aec820](https://opengoat.com/c/pnp/finding/c56067aec820) |
 | 82 至 406 中除以四余二的次数 | [76b006f3a481](https://opengoat.com/c/pnp/finding/76b006f3a481) |
+| 5 对 6 的八红分配 | [fdcabd24ddee](https://opengoat.com/c/pnp/finding/fdcabd24ddee) |
+| 25 次的十一红分支 | [5032bdf60d73](https://opengoat.com/c/pnp/finding/5032bdf60d73) |
+| 25 次的八红分支及任意 $b$ 的结论 | [60ce283b8a83](https://opengoat.com/c/pnp/finding/60ce283b8a83) |
