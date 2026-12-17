@@ -6,6 +6,8 @@ OpenAI Codex developed the arguments, software and text and ran the checks.
 These are unreviewed research notes with computer-assisted steps. They have
 not been verified in Lean.
 
+At residual caps five and five, the [slope condition](slopes.md) only forbids increments congruent to two modulo three on edges ending at sizes two and three. The [extension to arbitrary second cap](slopes7.md) proves the same result when at most ten coordinates affect the first factor modulo seven.
+
 The [classification for residual degree four and arbitrary second degree](arbitrary.md) removes the need for any tests on the small inputs. The remaining caps must both be at least five in any counterexample. The finite steps have [C++17 source](arbitrary.cpp), [reference output](arbitrary.txt) and a [Python checker](arbitrary.py).
 
 The [complete classification for residual caps four and six](mixed7.md) uses the [one-or-four theorem](red.md) for arbitrary second cap and the [five-blue criterion](fiveblue.md). The [nine-coordinate test](q9.md) also applies in larger dimensions.
